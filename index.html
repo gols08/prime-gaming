@@ -1,0 +1,4961 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRIME GAMING — Warnet PC &amp; PlayStation di Bandung</title>
+  <meta name="description" content="Cek unit PC dan PlayStation yang tersedia di PRIME GAMING, lihat harga, dan reservasi melalui WhatsApp.">
+  <meta property="og:title" content="PRIME GAMING — Warnet PC &amp; PlayStation">
+  <meta property="og:description" content="Informasi unit, daftar game, tarif, dan reservasi WhatsApp di PRIME GAMING.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#080B18">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+     
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+       
+      --bg-canvas: #080B18;
+      --bg-surface: #11182D;
+      --bg-surface-alt: #18213A;
+      --bg-surface-hover: #202C4A;
+      --bg-input: #0D1427;
+
+      --text-primary: #F7FAFF;
+      --text-secondary: #AAB5C9;
+      --text-muted: #748198;
+
+      --border-subtle: rgba(149, 174, 255, 0.12);
+      --border-strong: rgba(149, 174, 255, 0.24);
+
+       
+      --accent-pc: #66A8FF;
+      --accent-pc-soft: rgba(76, 142, 255, 0.12);
+      --accent-pc-border: rgba(102, 168, 255, 0.42);
+      --accent-pc-glow: rgba(76, 142, 255, 0.22);
+
+      --accent-ps: #8A68FF;
+      --accent-ps-bright: #B9A5FF;
+      --accent-ps-soft: rgba(138, 104, 255, 0.16);
+      --accent-ps-border: rgba(156, 128, 255, 0.44);
+      --accent-ps-glow: rgba(138, 104, 255, 0.24);
+
+       
+      --status-avail: #22C55E;
+      --status-avail-bg: rgba(34, 197, 94, 0.10);
+      --status-occ: #F87171;
+      --status-occ-bg: rgba(248, 113, 113, 0.10);
+      --status-maint: #FACC15;
+      --status-maint-bg: rgba(250, 204, 21, 0.10);
+
+       
+      --font-sans: "Space Grotesk", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
+
+       
+      --container-max: 1200px;
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 14px;
+      --header-height: 64px;
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    html {
+      scroll-behavior: smooth;
+      color-scheme: dark;
+      background-color: var(--bg-canvas);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    body {
+      background:
+        radial-gradient(ellipse at 12% 8%, rgba(37, 99, 235, 0.18), transparent 38%),
+        radial-gradient(ellipse at 88% 28%, rgba(124, 58, 237, 0.17), transparent 36%),
+        linear-gradient(140deg, #080B18 0%, #0B1226 48%, #100D24 100%);
+      background-size: 155% 155%, 155% 155%, 100% 100%;
+      background-position: 0% 45%, 100% 55%, center;
+      background-attachment: fixed;
+      animation: ambient-pan 28s ease-in-out infinite alternate;
+      color: var(--text-primary);
+      letter-spacing: 0;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    @keyframes ambient-pan {
+      to {
+        background-position: 100% 55%, 0% 45%, center;
+      }
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font: inherit;
+      color: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      background: none;
+      border: none;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent-pc);
+      outline-offset: 2px;
+    }
+
+    .mono {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-inline: auto;
+      padding-inline: 24px;
+    }
+
+     
+
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      height: var(--header-height);
+      background: rgba(8, 11, 24, 0.84);
+      backdrop-filter: blur(16px) saturate(130%);
+      -webkit-backdrop-filter: blur(16px) saturate(130%);
+      border-bottom: 1px solid var(--border-subtle);
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.18);
+    }
+
+    .site-header::after {
+      content: "";
+      position: absolute;
+      left: -28%;
+      bottom: -1px;
+      width: 28%;
+      height: 2px;
+      pointer-events: none;
+      background: linear-gradient(90deg, transparent, var(--accent-pc), var(--accent-ps), transparent);
+      filter: drop-shadow(0 0 6px var(--accent-ps-glow));
+      animation: header-beam 14s linear infinite;
+    }
+
+    @keyframes header-beam {
+      to { left: 100%; }
+    }
+
+    .header-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+    }
+
+    .brand-wordmark {
+      display: inline-flex;
+      align-items: center;
+      font-size: 1.125rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .brand-logo {
+      display: block;
+      width: clamp(120px, 15vw, 184px);
+      max-height: 40px;
+      height: auto;
+      object-fit: contain;
+      object-position: left center;
+    }
+
+    .primary-nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .primary-nav a {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      white-space: nowrap;
+      flex-shrink: 0;
+      padding-block: 6px;
+      position: relative;
+      transition: color 0.18s ease;
+    }
+
+    .primary-nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 1.5px;
+      background: var(--accent-pc);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.2s var(--ease-out);
+    }
+
+    .primary-nav a:hover {
+      color: var(--text-primary);
+    }
+
+    .primary-nav a:hover::after {
+      transform: scaleX(1);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--accent-ps-border);
+      background: linear-gradient(135deg, rgba(76, 142, 255, 0.18), rgba(138, 104, 255, 0.22));
+      color: var(--text-primary);
+      transition: border-color 0.16s ease, box-shadow 0.16s ease, transform 0.16s var(--ease-out);
+    }
+
+    .mobile-menu-btn:hover {
+      border-color: var(--accent-ps-bright);
+      box-shadow: 0 0 16px var(--accent-ps-glow);
+      transform: translateY(-1px);
+    }
+
+    .mobile-nav-drawer {
+      display: none;
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 12px 24px 18px;
+    }
+
+    .mobile-nav-drawer.is-open {
+      display: block;
+    }
+
+    .mobile-nav-drawer a {
+      display: block;
+      padding: 12px 0;
+      font-size: 0.9375rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .mobile-nav-drawer a:last-child {
+      border-bottom: none;
+    }
+
+     
+
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 42px;
+      padding: 10px 20px;
+      border-radius: var(--radius-sm);
+      font-size: 0.875rem;
+      font-weight: 600;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: transform 0.16s var(--ease-out), background 0.16s ease, border-color 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: linear-gradient(115deg, #2D6FE8 0%, #6946D3 100%);
+      color: #FFFFFF;
+      box-shadow: 0 5px 16px rgba(74, 103, 226, 0.24);
+    }
+
+    .btn-primary:hover {
+      background: linear-gradient(115deg, #4385F5 0%, #805CE8 100%);
+      box-shadow: 0 7px 22px rgba(93, 110, 244, 0.36);
+      transform: translateY(-1px);
+    }
+
+    .btn-ps {
+      background: linear-gradient(115deg, #5D49D8 0%, #9A50D8 100%);
+      color: #F8FAFC;
+      box-shadow: 0 5px 16px rgba(138, 104, 255, 0.24);
+    }
+
+    .btn-ps:hover {
+      background: linear-gradient(115deg, #715CEB 0%, #AD65E8 100%);
+      box-shadow: 0 7px 22px rgba(138, 104, 255, 0.36);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background: linear-gradient(120deg, rgba(76, 142, 255, 0.14), rgba(138, 104, 255, 0.16));
+      color: var(--text-primary);
+      border: 1px solid rgba(133, 145, 255, 0.35);
+    }
+
+    .btn-secondary:hover {
+      background: linear-gradient(120deg, rgba(76, 142, 255, 0.26), rgba(138, 104, 255, 0.28));
+      border-color: var(--accent-ps-border);
+      box-shadow: 0 5px 16px rgba(93, 110, 244, 0.18);
+      transform: translateY(-1px);
+    }
+
+    .btn-ghost {
+      color: var(--accent-ps-bright);
+      padding-inline: 12px;
+      border: 1px solid rgba(138, 104, 255, 0.22);
+      background: linear-gradient(120deg, rgba(76, 142, 255, 0.07), rgba(138, 104, 255, 0.09));
+    }
+
+    .btn-ghost:hover {
+      color: var(--text-primary);
+      border-color: var(--accent-ps-border);
+      background: linear-gradient(120deg, rgba(76, 142, 255, 0.18), rgba(138, 104, 255, 0.2));
+    }
+
+    .btn-sm {
+      min-height: 36px;
+      padding: 7px 14px;
+      font-size: 0.8125rem;
+    }
+
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+     
+
+
+    section {
+      padding-block: 72px;
+      border-bottom: 1px solid var(--border-subtle);
+      scroll-margin-top: var(--header-height);
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 36px;
+    }
+
+    .section-kicker {
+      font-size: 0.8125rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-title {
+      font-size: clamp(1.5rem, 2.6vw, 2.125rem);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+      color: var(--text-primary);
+      text-wrap: balance;
+    }
+
+    .section-desc {
+      margin-top: 8px;
+      color: var(--text-secondary);
+      font-size: 0.9375rem;
+      max-width: 62ch;
+    }
+
+     
+
+
+    .hero-section {
+      position: relative;
+      isolation: isolate;
+      padding-top: 52px;
+      padding-bottom: 64px;
+      background: var(--bg-canvas);
+    }
+
+    .hero-section::before {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse at 18% 18%, rgba(37, 99, 235, 0.19), transparent 38%),
+        radial-gradient(ellipse at 82% 58%, rgba(124, 58, 237, 0.18), transparent 40%);
+      background-size: 125% 125%;
+      animation: hero-glow-drift 18s ease-in-out infinite alternate;
+    }
+
+    @keyframes hero-glow-drift {
+      to {
+        background-position: 100% 0%, 0% 100%;
+        opacity: 0.62;
+      }
+    }
+
+    .live-status-state:not(.is-closed)::before {
+      content: "";
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      margin-right: 8px;
+      border-radius: 50%;
+      background: currentColor;
+      box-shadow: 0 0 10px currentColor;
+      vertical-align: 1px;
+      animation: status-glow 2s ease-in-out infinite;
+    }
+
+    @keyframes status-glow {
+      50% { opacity: 0.48; transform: scale(0.82); }
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-items: center;
+      gap: 40px;
+    }
+
+    .hero-copy {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      min-width: 0;
+      max-width: none;
+    }
+
+    .live-status-line {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.8125rem;
+      color: var(--text-secondary);
+      margin-bottom: 18px;
+    }
+
+    .live-status-state {
+      font-weight: 600;
+      color: var(--status-avail);
+    }
+
+    .live-status-state.is-closed {
+      color: var(--status-occ);
+    }
+
+    .meta-sep {
+      color: var(--text-muted);
+      user-select: none;
+    }
+
+    .hero-title {
+      font-size: clamp(2.15rem, 3.6vw, 3.25rem);
+      font-weight: 700;
+      letter-spacing: -0.035em;
+      line-height: 1.12;
+      color: var(--text-primary);
+      text-wrap: balance;
+      max-width: 16ch;
+    }
+
+    .hero-subtitle {
+      margin-top: 20px;
+      font-size: 1rem;
+      line-height: 1.65;
+      color: var(--text-secondary);
+      max-width: 54ch;
+    }
+
+    .hero-cta-row {
+      margin-top: 30px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .hero-trust-meta {
+      margin-top: 26px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    .photo-carousel {
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      background: var(--bg-surface);
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.24);
+    }
+
+    .carousel-viewport {
+      position: relative;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      background: var(--bg-canvas);
+    }
+
+    .carousel-slide {
+      position: absolute;
+      inset: 0;
+      margin: 0;
+      transform: translateX(100%);
+      transition: transform 0.65s var(--ease-out);
+      will-change: transform;
+    }
+
+    .carousel-slide.is-active {
+      z-index: 2;
+      transform: translateX(0);
+    }
+
+    .carousel-slide.is-before {
+      z-index: 1;
+      transform: translateX(-100%);
+    }
+
+    .carousel-image {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .carousel-slide:first-child .carousel-image {
+      object-position: center 58%;
+    }
+
+    .carousel-caption {
+      position: absolute;
+      inset: auto 0 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding: clamp(18px, 3vw, 32px);
+      padding-right: 120px;
+      background: linear-gradient(transparent, rgba(4, 7, 17, 0.84));
+    }
+
+    .carousel-caption strong {
+      font-size: clamp(1rem, 2vw, 1.375rem);
+      color: #FFFFFF;
+    }
+
+    .carousel-caption span {
+      font-size: 0.875rem;
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    .carousel-controls {
+      position: absolute;
+      z-index: 3;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    .carousel-indicators,
+    .carousel-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .carousel-indicators {
+      position: absolute;
+      right: 16px;
+      bottom: 16px;
+      padding: 8px 10px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 999px;
+      background: rgba(8, 11, 24, 0.38);
+      backdrop-filter: blur(8px);
+      pointer-events: auto;
+    }
+
+    .carousel-indicator {
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      background: var(--text-muted);
+      transition: width 0.2s ease, background-color 0.2s ease;
+    }
+
+    .carousel-indicator[aria-pressed="true"] {
+      width: 24px;
+      background: var(--accent-pc);
+    }
+
+    .carousel-control {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      border-radius: 50%;
+      background: rgba(8, 11, 24, 0.32);
+      backdrop-filter: blur(8px);
+      color: var(--text-primary);
+      font-size: 1.25rem;
+      font-weight: 700;
+      opacity: 0.78;
+      pointer-events: auto;
+      transition: border-color 0.16s ease, background 0.16s ease, opacity 0.16s ease;
+    }
+
+    .carousel-control:hover {
+      border-color: rgba(255, 255, 255, 0.64);
+      background: rgba(8, 11, 24, 0.62);
+      opacity: 1;
+    }
+
+    .carousel-actions {
+      position: absolute;
+      inset: 0;
+      align-items: center;
+      justify-content: space-between;
+      padding-inline: 14px;
+      pointer-events: none;
+    }
+
+     
+    .arena-blueprint {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .blueprint-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .blueprint-title {
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .blueprint-sub {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .blueprint-zones {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-areas:
+        "premium semi ps5"
+        "regular regular ps4";
+      align-items: start;
+      gap: 12px;
+    }
+
+    .blueprint-zone-block {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      gap: 10px;
+      padding: 14px;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, 0.015);
+    }
+
+    .blueprint-zone-block:nth-child(1) { grid-area: premium; }
+    .blueprint-zone-block:nth-child(2) { grid-area: semi; }
+    .blueprint-zone-block:nth-child(3) { grid-area: regular; }
+    .blueprint-zone-block:nth-child(4) { grid-area: ps5; }
+    .blueprint-zone-block:nth-child(5) { grid-area: ps4; }
+
+    .blueprint-zone-label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .blueprint-zone-label > span:first-child {
+      min-width: 0;
+    }
+
+    .blueprint-zone-label .mono {
+      flex-shrink: 0;
+      padding: 2px 7px;
+      border: 1px solid var(--border-subtle);
+      border-radius: 999px;
+      background: var(--bg-surface);
+      color: var(--text-muted);
+      font-size: 0.6875rem;
+    }
+
+    .blueprint-zone-label .zone-pc { color: var(--accent-pc); }
+    .blueprint-zone-label .zone-ps { color: var(--accent-ps-bright); }
+
+    .blueprint-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+      gap: 8px;
+    }
+
+    .mini-seat {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 3px;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-subtle);
+      border-left-width: 3px;
+      min-height: 58px;
+      min-width: 0;
+      text-align: left;
+      transition: transform 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+    }
+
+    .mini-seat:hover:not(:disabled) {
+      transform: translateY(-2px);
+      background: var(--bg-surface-hover);
+    }
+
+    .mini-seat.is-pc:hover:not(:disabled) {
+      border-color: var(--accent-pc-border);
+    }
+
+    .mini-seat.is-ps:hover:not(:disabled) {
+      border-color: var(--accent-ps-border);
+    }
+
+    .mini-seat-id {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .mini-seat-state {
+      font-size: 0.6875rem;
+      font-weight: 500;
+    }
+
+    .mini-seat[data-status="available"] { border-left-color: var(--status-avail); }
+    .mini-seat[data-status="occupied"] { border-left-color: var(--status-occ); }
+    .mini-seat[data-status="maintenance"] { border-left-color: var(--status-maint); }
+
+    .mini-seat[data-status="available"] .mini-seat-state { color: var(--status-avail); }
+    .mini-seat[data-status="occupied"] .mini-seat-state { color: var(--status-occ); }
+    .mini-seat[data-status="maintenance"] .mini-seat-state { color: var(--status-maint); }
+
+    .mini-seat[data-status="maintenance"] {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
+    .blueprint-legend {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-subtle);
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .legend-items {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .legend-swatch {
+      width: 8px;
+      height: 8px;
+      border-radius: 2px;
+      display: inline-block;
+    }
+
+     
+    .zone-summary-strip {
+      margin-top: 36px;
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .zone-kpi-card {
+      background: linear-gradient(135deg, rgba(76, 142, 255, 0.13), var(--bg-surface) 68%);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      min-width: 0;
+      padding: 16px 18px;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .zone-kpi-card.is-ps {
+      background: linear-gradient(135deg, rgba(138, 104, 255, 0.16), var(--bg-surface) 68%);
+    }
+
+    .zone-kpi-card:hover {
+      transform: translateY(-2px);
+    }
+
+    .zone-kpi-card.is-pc:hover {
+      border-color: var(--accent-pc-border);
+      box-shadow: 0 8px 24px -12px var(--accent-pc-glow);
+    }
+
+    .zone-kpi-card.is-ps:hover {
+      border-color: var(--accent-ps-border);
+      box-shadow: 0 8px 24px -12px var(--accent-ps-glow);
+    }
+
+    .zone-kpi-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.8125rem;
+      font-weight: 600;
+    }
+
+    .zone-kpi-head.is-pc { color: var(--accent-pc); }
+    .zone-kpi-head.is-ps { color: var(--accent-ps-bright); }
+
+    .zone-kpi-count {
+      font-size: 1.375rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.2;
+    }
+
+    .zone-kpi-meta {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+     
+
+
+    .filter-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+
+    .segmented-group {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      background: var(--bg-surface);
+      padding: 5px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .seg-btn {
+      min-height: 36px;
+      padding: 7px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 0.8125rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: background 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .seg-btn:hover {
+      color: var(--text-primary);
+      background: linear-gradient(120deg, rgba(76, 142, 255, 0.10), rgba(138, 104, 255, 0.12));
+    }
+
+    .seg-btn.is-active {
+      background: linear-gradient(120deg, rgba(76, 142, 255, 0.18), rgba(138, 104, 255, 0.2));
+      color: var(--text-primary);
+      font-weight: 600;
+      box-shadow: inset 0 0 0 1px rgba(149, 174, 255, 0.16);
+    }
+
+    .seg-btn.is-active[data-accent="pc"] {
+      background: linear-gradient(120deg, rgba(76, 142, 255, 0.24), rgba(76, 142, 255, 0.12));
+      color: var(--accent-pc);
+    }
+
+    .seg-btn.is-active[data-accent="ps"] {
+      background: linear-gradient(120deg, rgba(138, 104, 255, 0.14), rgba(138, 104, 255, 0.28));
+      color: var(--accent-ps-bright);
+    }
+
+    .station-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+
+    .station-card {
+      background: linear-gradient(135deg, rgba(76, 142, 255, 0.09), var(--bg-surface) 64%);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: left;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+    }
+
+    .station-card.zone-ps {
+      background: linear-gradient(135deg, rgba(138, 104, 255, 0.12), var(--bg-surface) 64%);
+    }
+
+    .station-card.is-clickable {
+      cursor: pointer;
+    }
+
+    .station-card.is-clickable:hover {
+      transform: translateY(-2px);
+      background: linear-gradient(135deg, rgba(76, 142, 255, 0.22), var(--bg-surface-alt) 70%);
+    }
+
+    .station-card.zone-pc.is-clickable:hover {
+      border-color: var(--accent-pc-border);
+      box-shadow: 0 10px 28px -12px var(--accent-pc-glow);
+    }
+
+    .station-card.zone-ps.is-clickable:hover {
+      border-color: var(--accent-ps-border);
+      box-shadow: 0 10px 28px -12px var(--accent-ps-glow);
+    }
+
+    .station-card[data-status="maintenance"] {
+      opacity: 0.72;
+      cursor: not-allowed;
+    }
+
+    .station-meta-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .station-zone-text.zone-pc { color: var(--accent-pc); font-weight: 600; }
+    .station-zone-text.zone-ps { color: var(--accent-ps-bright); font-weight: 600; }
+
+    .station-name {
+      font-size: 1.0625rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: 6px;
+      letter-spacing: -0.01em;
+    }
+
+    .station-specs {
+      font-size: 0.8125rem;
+      color: var(--text-secondary);
+      margin-top: 4px;
+    }
+
+    .station-rate {
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-top: 10px;
+    }
+
+    .station-rate span {
+      font-size: 0.75rem;
+      font-weight: 400;
+      color: var(--text-muted);
+    }
+
+    .station-footer {
+      padding-top: 14px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.8125rem;
+    }
+
+    .status-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 600;
+    }
+
+    .status-label.is-available { color: var(--status-avail); }
+    .status-label.is-occupied { color: var(--status-occ); }
+    .status-label.is-maintenance { color: var(--status-maint); }
+
+    .station-cta-hint {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .station-card.is-clickable:hover .station-cta-hint {
+      color: var(--text-primary);
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      padding: 48px 24px;
+      text-align: center;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      color: var(--text-secondary);
+    }
+
+    .empty-state p {
+      margin-bottom: 16px;
+    }
+
+     
+
+
+    .specs-games-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+      gap: 40px;
+      align-items: start;
+    }
+
+    .specs-games-layout > *,
+    .pricing-layout > *,
+    .info-grid > * {
+      min-width: 0;
+    }
+
+    .panel-header-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .panel-heading {
+      font-size: 1.125rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .spec-sheet {
+      margin-top: 18px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .spec-sheet-banner {
+      padding: 20px 22px;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .spec-sheet-title {
+      font-size: 1.125rem;
+      font-weight: 700;
+    }
+
+    .spec-sheet-title.is-pc { color: var(--accent-pc); }
+    .spec-sheet-title.is-ps { color: var(--accent-ps-bright); }
+
+    .spec-sheet-rate {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+    }
+
+    .spec-list {
+      list-style: none;
+    }
+
+    .spec-row {
+      display: grid;
+      grid-template-columns: 145px 1fr;
+      gap: 16px;
+      padding: 13px 22px;
+      border-bottom: 1px solid var(--border-subtle);
+      font-size: 0.875rem;
+    }
+
+    .spec-row:last-child {
+      border-bottom: none;
+    }
+
+    .spec-key {
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .spec-val {
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+     
+    .game-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .search-field-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 14px;
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    .text-input, .select-input, .textarea-input {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-input);
+      border: 1px solid var(--border-strong);
+      color: var(--text-primary);
+      font-size: 0.875rem;
+      transition: border-color 0.16s ease;
+    }
+
+    .search-input {
+      padding-left: 42px;
+      padding-right: 40px;
+    }
+
+    .text-input:focus, .select-input:focus, .textarea-input:focus {
+      outline: none;
+      border-color: var(--accent-pc);
+    }
+
+    .clear-search-btn {
+      position: absolute;
+      right: 8px;
+      width: 32px;
+      height: 32px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-muted);
+      border-radius: var(--radius-sm);
+    }
+
+    .clear-search-btn:hover {
+      color: var(--text-primary);
+      background: linear-gradient(135deg, rgba(76, 142, 255, 0.24), rgba(138, 104, 255, 0.26));
+    }
+
+    .game-list-container {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      max-height: 454px;
+      overflow-y: auto;
+    }
+
+    .game-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 13px 18px;
+      border-bottom: 1px solid var(--border-subtle);
+      transition: background-color 0.14s ease;
+    }
+
+    .game-row > div:first-child {
+      min-width: 0;
+    }
+
+    .game-row:last-child {
+      border-bottom: none;
+    }
+
+    .game-row:hover {
+      background: rgba(240, 246, 252, 0.025);
+    }
+
+    .game-title {
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .game-meta {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .game-platforms {
+      font-size: 0.75rem;
+      color: var(--text-secondary);
+      text-align: right;
+      flex-shrink: 0;
+      max-width: 45%;
+      overflow-wrap: anywhere;
+    }
+
+     
+
+
+    .pricing-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+      gap: 40px;
+      align-items: start;
+    }
+
+    .rate-table-wrap {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      overflow-x: auto;
+      max-width: 100%;
+      min-width: 0;
+    }
+
+    .rate-table {
+      width: 100%;
+      min-width: 720px;
+      border-collapse: collapse;
+      font-size: 0.875rem;
+    }
+
+    .rate-table th {
+      text-align: left;
+      padding: 14px 16px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      border-bottom: 1px solid var(--border-subtle);
+      white-space: nowrap;
+    }
+
+    .rate-table td {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      vertical-align: middle;
+    }
+
+    .rate-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .rate-table .num-col {
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .zone-name-cell {
+      font-weight: 600;
+    }
+
+    .zone-name-cell.is-pc { color: var(--accent-pc); }
+    .zone-name-cell.is-ps { color: var(--accent-ps-bright); }
+
+    .promo-packages {
+      margin-top: 20px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .promo-card {
+      background: linear-gradient(135deg, rgba(76, 142, 255, 0.12), var(--bg-surface) 70%);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .promo-card:nth-child(2) {
+      background: linear-gradient(135deg, rgba(138, 104, 255, 0.16), var(--bg-surface) 70%);
+    }
+
+    .promo-card:nth-child(3) {
+      background: linear-gradient(135deg, rgba(76, 142, 255, 0.13), rgba(138, 104, 255, 0.15), var(--bg-surface) 78%);
+    }
+
+    .promo-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent-ps-border);
+    }
+
+    .promo-card-title {
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .promo-card-highlight {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--accent-pc);
+    }
+
+    .promo-card-desc {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+     
+    .calculator-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .calc-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .calc-title {
+      font-size: 1.0625rem;
+      font-weight: 700;
+    }
+
+    .calc-reset-link {
+      font-size: 0.8125rem;
+      color: var(--accent-ps-bright);
+      text-decoration: underline;
+      text-decoration-color: rgba(138, 104, 255, 0.38);
+      text-underline-offset: 3px;
+    }
+
+    .calc-reset-link:hover {
+      color: var(--accent-pc);
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .form-label {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .calc-two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .stepper {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--bg-input);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      min-height: 44px;
+      padding: 2px;
+      width: 100%;
+    }
+
+    .stepper-btn {
+      width: 40px;
+      height: 38px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 4px;
+      font-size: 1.125rem;
+      color: var(--text-primary);
+      transition: background-color 0.14s ease;
+    }
+
+    .stepper-btn:hover:not(:disabled) {
+      background: linear-gradient(135deg, rgba(76, 142, 255, 0.3), rgba(138, 104, 255, 0.34));
+      color: #FFFFFF;
+    }
+
+    .stepper-val {
+      font-size: 0.9375rem;
+      font-weight: 600;
+      min-width: 36px;
+      text-align: center;
+    }
+
+    .range-slider {
+      width: 100%;
+      accent-color: var(--accent-pc);
+      cursor: pointer;
+      height: 6px;
+    }
+
+    .duration-presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .preset-btn {
+      min-height: 34px;
+      padding: 5px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-subtle);
+      background: linear-gradient(135deg, rgba(76, 142, 255, 0.08), rgba(138, 104, 255, 0.1));
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: border-color 0.16s ease, color 0.16s ease, background 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .preset-btn:hover, .preset-btn.is-active {
+      border-color: var(--accent-ps-border);
+      color: #FFFFFF;
+      background: linear-gradient(115deg, rgba(76, 142, 255, 0.48), rgba(138, 104, 255, 0.52));
+      box-shadow: 0 4px 14px rgba(93, 110, 244, 0.2);
+    }
+
+    .addon-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .addon-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .addon-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .addon-name {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+
+    .addon-price {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .addon-stepper {
+      width: 112px;
+      min-height: 36px;
+    }
+
+    .addon-stepper .stepper-btn {
+      width: 34px;
+      height: 32px;
+      font-size: 1rem;
+    }
+
+    .receipt-box {
+      padding-top: 16px;
+      border-top: 1px solid var(--border-strong);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .receipt-line {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+    }
+
+    .receipt-line.is-discount {
+      color: var(--status-avail);
+    }
+
+    .receipt-total {
+      margin-top: 6px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border-strong);
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .receipt-total-label {
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .receipt-total-amount {
+      font-size: 1.625rem;
+      font-weight: 700;
+      color: var(--accent-pc);
+      letter-spacing: -0.02em;
+    }
+
+     
+
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 48px;
+      align-items: start;
+    }
+
+    .facility-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px 28px;
+    }
+
+    .facility-item {
+      padding-top: 14px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .facility-num {
+      font-size: 0.75rem;
+      color: var(--accent-pc);
+      margin-bottom: 6px;
+    }
+
+    .facility-title {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .facility-desc {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    .rules-block {
+      margin-top: 36px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .rules-list {
+      list-style: none;
+      margin-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .rules-list li {
+      display: grid;
+      grid-template-columns: 32px 1fr;
+      gap: 10px;
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+    }
+
+    .rules-list .rule-idx {
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .location-panel {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .location-social-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .location-social-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 40px;
+      padding: 7px 12px;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      background: var(--bg-canvas);
+      color: var(--text-secondary);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      transition: color 0.18s ease, border-color 0.18s ease, transform 0.18s var(--ease-out);
+    }
+
+    .location-social-link:hover {
+      color: var(--accent-ps-bright);
+      border-color: var(--accent-ps-border);
+      transform: translateY(-2px);
+    }
+
+    .location-social-link svg {
+      width: 18px;
+      height: 18px;
+      flex: 0 0 auto;
+    }
+
+    .location-meta-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .location-meta-item dt {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-bottom: 3px;
+    }
+
+    .location-meta-item dd {
+      font-size: 0.9375rem;
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    .location-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .history-panel {
+      margin-top: 40px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .history-grid {
+      margin-top: 16px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+
+    .history-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .history-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.8125rem;
+    }
+
+    .booking-code-text {
+      color: var(--accent-pc);
+      font-weight: 700;
+    }
+
+    .history-card-body {
+      font-size: 0.875rem;
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .history-card-meta {
+      font-size: 0.8125rem;
+      color: var(--text-secondary);
+    }
+
+     
+
+
+    dialog {
+      margin: auto;
+      padding: 0;
+      width: min(560px, calc(100vw - 32px));
+      max-height: calc(100dvh - 32px);
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.72);
+      overflow: hidden;
+    }
+
+    dialog.modal-wide {
+      width: min(820px, calc(100vw - 32px));
+    }
+
+    dialog::backdrop {
+      background: rgba(4, 7, 11, 0.78);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+    }
+
+    dialog[open] {
+      display: flex;
+      flex-direction: column;
+      animation: modalFadeIn 0.18s var(--ease-out);
+    }
+
+    @keyframes modalFadeIn {
+      from { opacity: 0; transform: translateY(8px) scale(0.99); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .modal-header {
+      padding: 18px 24px;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-shrink: 0;
+    }
+
+    .modal-title {
+      font-size: 1.0625rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .modal-close-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: var(--radius-sm);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-secondary);
+    }
+
+    .modal-close-btn:hover {
+      background: linear-gradient(135deg, rgba(76, 142, 255, 0.22), rgba(138, 104, 255, 0.24));
+      color: var(--text-primary);
+    }
+
+    .modal-body {
+      padding: 22px 24px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .modal-footer {
+      padding: 16px 24px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-shrink: 0;
+      background: rgba(9, 12, 16, 0.45);
+    }
+
+    .form-grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .field-error {
+      font-size: 0.75rem;
+      color: var(--status-occ);
+      min-height: 16px;
+    }
+
+    .alert-inline {
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 0.8125rem;
+      line-height: 1.45;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .alert-inline.is-error {
+      background: var(--status-occ-bg);
+      border-color: rgba(248, 113, 113, 0.32);
+      color: #FECACA;
+    }
+
+    .alert-inline.is-info {
+      background: var(--accent-pc-soft);
+      border-color: var(--accent-pc-border);
+      color: var(--text-primary);
+    }
+
+    .wa-preview-box {
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+      font-size: 0.8125rem;
+      line-height: 1.55;
+      white-space: pre-wrap;
+      color: var(--text-secondary);
+      max-height: 220px;
+      overflow-y: auto;
+    }
+
+     
+    .admin-station-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .admin-station-row {
+      display: grid;
+      grid-template-columns: 150px 140px 1fr 120px;
+      gap: 10px;
+      align-items: center;
+      padding: 12px 14px;
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+    }
+
+    .admin-time-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .admin-time-group .text-input {
+      min-height: 36px;
+      padding: 6px 10px;
+      width: 110px;
+    }
+
+    .admin-station-row .select-input,
+    .admin-station-row .rate-input {
+      min-height: 36px;
+      padding: 6px 10px;
+    }
+
+    .quick-hour-btn {
+      min-height: 32px;
+      padding: 4px 8px;
+      font-size: 0.75rem;
+      border-radius: 4px;
+      border: 1px solid rgba(102, 168, 255, 0.28);
+      color: var(--accent-pc);
+      background: linear-gradient(120deg, rgba(76, 142, 255, 0.1), rgba(138, 104, 255, 0.12));
+    }
+
+    .quick-hour-btn:hover {
+      border-color: var(--accent-ps-border);
+      color: var(--accent-ps-bright);
+      background: linear-gradient(120deg, rgba(76, 142, 255, 0.2), rgba(138, 104, 255, 0.22));
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+     
+
+
+    .site-footer {
+      padding-block: 42px;
+      background: linear-gradient(180deg, rgba(17, 24, 45, 0.78), #080B18);
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .footer-brand-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .footer-sub {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 20px;
+      font-size: 0.8125rem;
+      color: var(--text-secondary);
+    }
+
+    .footer-links a:hover {
+      color: var(--text-primary);
+    }
+
+    .operator-trigger {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 36px;
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(138, 104, 255, 0.28);
+      font-size: 0.75rem;
+      color: var(--accent-ps-bright);
+      background: linear-gradient(120deg, rgba(76, 142, 255, 0.08), rgba(138, 104, 255, 0.1));
+      transition: color 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+    }
+
+    .operator-trigger:hover {
+      color: var(--text-primary);
+      border-color: var(--accent-ps-border);
+      background: linear-gradient(120deg, rgba(76, 142, 255, 0.2), rgba(138, 104, 255, 0.22));
+    }
+
+    .toast-region {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 100;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      pointer-events: none;
+    }
+
+    .toast {
+      pointer-events: auto;
+      background: var(--bg-surface-hover);
+      color: var(--text-primary);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      padding: 12px 16px;
+      font-size: 0.8125rem;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+      max-width: 340px;
+    }
+
+    .scroll-reveal {
+      opacity: 0;
+      filter: blur(4px);
+      transform: translate3d(0, 20px, 0);
+      transition:
+        opacity 0.55s ease,
+        filter 0.55s ease,
+        transform 0.55s var(--ease-out);
+      transition-delay: var(--scroll-reveal-delay, 0ms);
+    }
+
+    .scroll-reveal[data-scroll-direction="up"] {
+      transform: translate3d(0, -20px, 0);
+    }
+
+    .scroll-reveal.is-in-view {
+      opacity: 1;
+      filter: blur(0);
+      transform: translate3d(0, 0, 0);
+    }
+
+     
+
+
+    @media (max-width: 1024px) {
+      .hero-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 32px;
+      }
+
+      .specs-games-layout,
+      .pricing-layout,
+      .info-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .carousel-viewport {
+        aspect-ratio: 16 / 9;
+      }
+
+      .zone-summary-strip {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .blueprint-zones {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+          "premium semi"
+          "regular regular"
+          "ps5 ps4";
+      }
+
+      .admin-station-row {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 820px) {
+      .primary-nav {
+        display: none;
+      }
+
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+
+      .header-inner {
+        gap: 12px;
+      }
+    }
+
+    @media (max-width: 720px) {
+      :root {
+        --header-height: 60px;
+      }
+
+      .hero-section {
+        padding-top: 36px;
+        padding-bottom: 44px;
+      }
+
+      .carousel-viewport {
+        aspect-ratio: 4 / 3;
+      }
+
+      .hero-title {
+        font-size: clamp(2rem, 8vw, 2.75rem);
+      }
+
+      .arena-blueprint {
+        padding: 16px;
+      }
+
+      .container {
+        padding-inline: 16px;
+      }
+
+      section {
+        padding-block: 52px;
+      }
+
+      .primary-nav {
+        display: none;
+      }
+
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+
+      .header-inner {
+        gap: 12px;
+      }
+
+      .blueprint-zones,
+      .promo-packages,
+      .calc-two-col,
+      .form-grid-2,
+      .facility-list {
+        grid-template-columns: 1fr;
+      }
+
+      .blueprint-zones {
+        grid-template-areas:
+          "premium"
+          "semi"
+          "regular"
+          "ps5"
+          "ps4";
+      }
+
+      .zone-summary-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .spec-row {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+
+      .admin-station-row {
+        grid-template-columns: 1fr;
+      }
+
+      .btn, .seg-btn {
+        min-height: 44px;
+      }
+
+      .game-row {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 4px;
+      }
+
+      .game-platforms {
+        max-width: 100%;
+        text-align: left;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .header-inner {
+        gap: 8px;
+      }
+
+      .brand-wordmark {
+        font-size: 1rem;
+      }
+
+      .brand-logo {
+        width: clamp(112px, 34vw, 140px);
+      }
+
+      .header-actions {
+        gap: 8px;
+      }
+
+      .header-actions .btn {
+        padding-inline: 10px;
+        font-size: 0.75rem;
+      }
+
+      .mobile-menu-btn {
+        width: 40px;
+        height: 40px;
+      }
+
+      .blueprint-top {
+        align-items: flex-start;
+      }
+
+      .blueprint-top .btn {
+        padding-inline: 9px;
+      }
+
+      .hero-cta-row > .btn {
+        width: 100%;
+      }
+
+      .carousel-caption span {
+        font-size: 0.75rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+   
+
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-wordmark" id="headerBrand" aria-label="Prime Gaming">
+        <img class="brand-logo" src="https://i.ibb.co.com/1YG8h8Z4/prime-gaming-logo.png" alt="Prime Gaming">
+      </a>
+
+      <nav class="primary-nav" aria-label="Navigasi Utama">
+        <a href="#denah">Denah Unit</a>
+        <a href="#spek-game">Spek &amp; Game</a>
+        <a href="#tarif">Tarif &amp; Hitung</a>
+        <a href="#fasilitas">Fasilitas</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="headerBookBtn">Booking Unit</button>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileNavDrawer" aria-label="Buka menu navigasi">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav-drawer" id="mobileNavDrawer" aria-label="Navigasi Mobile">
+      <a href="#denah">Denah Unit</a>
+      <a href="#spek-game">Spek &amp; Game</a>
+      <a href="#tarif">Tarif &amp; Hitung</a>
+      <a href="#fasilitas">Fasilitas &amp; Lokasi</a>
+    </nav>
+  </header>
+
+  <main id="top">
+     
+
+
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="live-status-line" id="liveOperationalMeta">
+              <span class="live-status-state" id="openClosedLabel">Buka Sekarang</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span class="mono" id="liveClockText">Senin–Kamis 10.00–02.00 · Jumat–Minggu 24 Jam</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span id="heroAvailSummary" class="mono">Memuat unit...</span>
+            </div>
+
+            <h1 class="hero-title">Rasakan Sensasi Bermain  PC 240Hz atau PS 4 & PS5 di Bilik Nyaman</h1>
+            <p class="hero-subtitle">
+              Cek unit kosong sebelum berangkat, pilih yang cocok, lalu kirim reservasi lewat WhatsApp. Pilihan ada mulai dari PC Premium hingga bilik PS5 privat.
+            </p>
+
+            <div class="hero-cta-row">
+              <button type="button" class="btn btn-primary" id="heroBookBtn">Booking Sekarang</button>
+              <a href="#denah" class="btn btn-secondary">Lihat Unit Kosong</a>
+            </div>
+
+            <div class="hero-trust-meta">
+              <span>Internet Fiber Stabil</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>Ruangan Ber-AC &amp; Bebas Asap Rokok</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>Paket Malam 22:00 – 06:00</span>
+            </div>
+          </div>
+
+          <div class="photo-carousel" id="photoCarousel" role="region" aria-roledescription="carousel" aria-label="Galeri foto PRIME GAMING">
+            <div class="carousel-viewport" aria-live="off">
+              <figure class="carousel-slide is-active" role="group" aria-roledescription="slide" aria-label="1 dari 3" aria-hidden="false">
+                <img class="carousel-image" src="https://i.ibb.co.com/997J3vkB/prime-gallery-setup.webp" alt="Setup PC gaming dual monitor dengan keyboard dan mouse RGB" fetchpriority="high">
+                <figcaption class="carousel-caption">
+                  <strong>Setup Gaming Premium</strong>
+                  <span>Nyaman untuk bermain dan berkompetisi.</span>
+                </figcaption>
+              </figure>
+              <figure class="carousel-slide" role="group" aria-roledescription="slide" aria-label="2 dari 3" aria-hidden="true">
+                <img class="carousel-image" src="https://i.ibb.co.com/mCXSwg1C/prime-gallery-interior.webp" alt="Area PC gaming PRIME GAMING dengan pencahayaan biru dan deretan unit" loading="lazy">
+                <figcaption class="carousel-caption">
+                  <strong>Area PC Gaming</strong>
+                  <span>Unit lengkap dengan suasana gaming yang imersif.</span>
+                </figcaption>
+              </figure>
+              <figure class="carousel-slide" role="group" aria-roledescription="slide" aria-label="3 dari 3" aria-hidden="true">
+                <img class="carousel-image" src="https://i.ibb.co.com/yn7nFmJf/prime-gallery-exterior.webp" alt="Tampak depan dan area parkir PRIME GAMING" loading="lazy">
+                <figcaption class="carousel-caption">
+                  <strong>Lokasi PRIME GAMING</strong>
+                  <span>Temukan tempat kami dan mampir untuk bermain.</span>
+                </figcaption>
+              </figure>
+
+              <div class="carousel-controls">
+                <div class="carousel-indicators" role="group" aria-label="Pilih foto galeri">
+                  <button type="button" class="carousel-indicator" aria-label="Tampilkan foto 1 dari 3" aria-pressed="true"></button>
+                  <button type="button" class="carousel-indicator" aria-label="Tampilkan foto 2 dari 3" aria-pressed="false"></button>
+                  <button type="button" class="carousel-indicator" aria-label="Tampilkan foto 3 dari 3" aria-pressed="false"></button>
+                </div>
+                <div class="carousel-actions">
+                  <button type="button" class="carousel-control" id="carouselPrevious" aria-label="Foto sebelumnya">‹</button>
+                  <button type="button" class="carousel-control" id="carouselNext" aria-label="Foto berikutnya">›</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+         
+        <div class="zone-summary-strip" id="zoneSummaryStrip" aria-label="Ringkasan Ketersediaan Zona">
+           
+        </div>
+      </div>
+    </section>
+
+     
+
+
+    <section id="denah">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">
+              <span>Ketersediaan Unit</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span class="mono" id="stationCountLabel">22 unit</span>
+            </div>
+            <h2 class="section-title">Ketersediaan PC &amp; PlayStation</h2>
+            <p class="section-desc">
+              Pilih zona atau status untuk melihat unit yang masih kosong. Unit yang tersedia bisa langsung dipilih untuk booking.
+            </p>
+          </div>
+        </div>
+
+        <div class="arena-blueprint" aria-label="Denah dan status unit">
+          <div class="blueprint-top">
+            <div>
+              <div class="blueprint-title">Denah Unit Hari Ini</div>
+              <div class="blueprint-sub">Pilih unit kosong untuk mulai reservasi</div>
+            </div>
+            <span class="mono blueprint-sub" id="happyHourNotice">Begadang: 22:00–06:00</span>
+          </div>
+
+          <div class="blueprint-zones" id="denahBlueprintZones">
+             
+          </div>
+
+          <div class="blueprint-legend">
+            <div class="legend-items">
+              <span class="legend-item"><span class="legend-swatch" style="background: var(--status-avail);"></span>Tersedia</span>
+              <span class="legend-item"><span class="legend-swatch" style="background: var(--status-occ);"></span>Terpakai</span>
+              <span class="legend-item"><span class="legend-swatch" style="background: var(--status-maint);"></span>Maintenance</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-toolbar">
+          <div class="segmented-group" role="tablist" aria-label="Filter Zona Unit" id="zoneFilterBar">
+            <button type="button" class="seg-btn is-active" data-zone="ALL" role="tab" aria-selected="true">Semua Unit</button>
+            <button type="button" class="seg-btn" data-zone="PC Premium" data-accent="pc" role="tab" aria-selected="false">PC Premium</button>
+            <button type="button" class="seg-btn" data-zone="PC Reguler Semi Private" data-accent="pc" role="tab" aria-selected="false">PC Reguler Semi Private</button>
+            <button type="button" class="seg-btn" data-zone="PC Reguler" data-accent="pc" role="tab" aria-selected="false">PC Reguler</button>
+            <button type="button" class="seg-btn" data-zone="PS5" data-accent="ps" role="tab" aria-selected="false">PS5 Lounge</button>
+            <button type="button" class="seg-btn" data-zone="PS4" data-accent="ps" role="tab" aria-selected="false">PS4 Pro</button>
+          </div>
+
+          <div class="segmented-group" role="group" aria-label="Filter Status Unit" id="statusFilterBar">
+            <button type="button" class="seg-btn is-active" data-status="ALL">Semua Status</button>
+            <button type="button" class="seg-btn" data-status="available">Tersedia</button>
+            <button type="button" class="seg-btn" data-status="occupied">Terpakai</button>
+            <button type="button" class="seg-btn" data-status="maintenance">Maintenance</button>
+          </div>
+        </div>
+
+        <div class="station-grid" id="stationGrid" aria-live="polite">
+           
+        </div>
+      </div>
+    </section>
+
+     
+
+
+    <section id="spek-game">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">
+              <span>Perangkat &amp; Game</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span class="mono" id="gameTotalLabel">24 judul game</span>
+            </div>
+            <h2 class="section-title">Perangkat &amp; Game yang Tersedia</h2>
+            <p class="section-desc">
+              Lihat spesifikasi masing-masing zona dan cari game yang ingin dimainkan sebelum datang.
+            </p>
+          </div>
+        </div>
+
+        <div class="specs-games-layout">
+           
+          <div>
+            <div class="panel-header-row">
+              <h3 class="panel-heading">Spesifikasi Perangkat Keras</h3>
+            </div>
+
+            <div class="segmented-group" role="tablist" aria-label="Pilih Zona Spesifikasi" id="specTabBar">
+              <button type="button" class="seg-btn is-active" data-spec="PC Premium" data-accent="pc" role="tab" aria-selected="true">PC Premium</button>
+              <button type="button" class="seg-btn" data-spec="PC Reguler Semi Private" data-accent="pc" role="tab" aria-selected="false">Semi Private</button>
+              <button type="button" class="seg-btn" data-spec="PC Reguler" data-accent="pc" role="tab" aria-selected="false">PC Reguler</button>
+              <button type="button" class="seg-btn" data-spec="PS5" data-accent="ps" role="tab" aria-selected="false">PS5 Lounge</button>
+              <button type="button" class="seg-btn" data-spec="PS4" data-accent="ps" role="tab" aria-selected="false">PS4 Pro</button>
+            </div>
+
+            <div class="spec-sheet" id="specSheetContainer" aria-live="polite">
+               
+            </div>
+          </div>
+
+           
+          <div>
+            <div class="panel-header-row">
+              <h3 class="panel-heading">Daftar Game</h3>
+              <span class="mono" style="font-size: 0.8125rem; color: var(--text-muted);" id="gameMatchCount">24 judul</span>
+            </div>
+
+            <div class="game-controls">
+              <div class="search-field-wrap">
+                <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <label for="gameSearchInput" class="sr-only">Cari judul game atau genre</label>
+                <input type="search" id="gameSearchInput" class="text-input search-input" placeholder="Cari judul game atau genre (misal: Valorant, EA FC, Tekken)..." autocomplete="off">
+                <button type="button" id="clearGameSearchBtn" class="clear-search-btn hidden" aria-label="Hapus pencarian">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                  </svg>
+                </button>
+              </div>
+
+              <div class="segmented-group" role="group" aria-label="Filter Platform Game" id="gamePlatformBar">
+                <button type="button" class="seg-btn is-active" data-platform="ALL">Semua Platform</button>
+                <button type="button" class="seg-btn" data-platform="PC Reguler Semi Private" data-accent="pc">Semi Private</button>
+                <button type="button" class="seg-btn" data-platform="PC Reguler" data-accent="pc">PC Reguler</button>
+                <button type="button" class="seg-btn" data-platform="PC Premium" data-accent="pc">PC Premium</button>
+                <button type="button" class="seg-btn" data-platform="PS5" data-accent="ps">PS5</button>
+                <button type="button" class="seg-btn" data-platform="PS4" data-accent="ps">PS4</button>
+              </div>
+            </div>
+
+            <div class="game-list-container" id="gameListContainer" aria-live="polite">
+               
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+     
+
+
+    <section id="tarif">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">
+              <span>Tarif &amp; Perkiraan Biaya</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>Harga sudah termasuk estimasi paket</span>
+            </div>
+            <h2 class="section-title">Harga &amp; Perkiraan Biaya</h2>
+            <p class="section-desc">
+              Pilih durasi bermain dan lihat estimasi biayanya. Harga paket hemat dan paket malam sudah dihitung otomatis.
+            </p>
+          </div>
+        </div>
+
+        <div class="pricing-layout">
+           
+          <div>
+            <div class="rate-table-wrap">
+              <table class="rate-table">
+                <thead>
+                  <tr>
+                    <th>Zona</th>
+                    <th class="num-col">Per Jam</th>
+                    <th class="num-col">Paket 3 Jam (-10%)</th>
+                    <th class="num-col">Paket 5 Jam (-15%)</th>
+                    <th class="num-col">Begadang (8 Jam)</th>
+                  </tr>
+                </thead>
+                <tbody id="rateTableBody">
+                   
+                </tbody>
+              </table>
+            </div>
+
+            <div class="promo-packages" id="promoPackages">
+              <button type="button" class="promo-card" data-preset-mode="regular" data-preset-hours="3">
+                <span class="promo-card-title">Paket Hemat 3 Jam</span>
+                <span class="promo-card-highlight mono">Diskon 10% Otomatis</span>
+                <span class="promo-card-desc">Berlaku setiap hari untuk semua unit PC dan PlayStation.</span>
+              </button>
+
+              <button type="button" class="promo-card" data-preset-mode="regular" data-preset-hours="5">
+                <span class="promo-card-title">Paket Hemat 5 Jam</span>
+                <span class="promo-card-highlight mono">Free 45 Menit</span>
+                <span class="promo-card-desc">Pilihan paling hemat untuk push rank atau mabar seharian.</span>
+              </button>
+
+              <button type="button" class="promo-card" data-preset-mode="begadang" data-preset-hours="8">
+                <span class="promo-card-title">Paket Begadang</span>
+                <span class="promo-card-highlight mono">22:00 – 06:00 WIB</span>
+                <span class="promo-card-desc" id="begadangCardStatus">Tarif flat 8 jam penuh di jam malam.</span>
+              </button>
+            </div>
+          </div>
+
+           
+          <div class="calculator-card" aria-label="Kalkulator Estimasi Biaya Sewa">
+            <div class="calc-header">
+              <h3 class="calc-title">Kalkulator Estimasi Biaya</h3>
+              <button type="button" class="calc-reset-link" id="calcResetBtn">Reset</button>
+            </div>
+
+            <div class="calc-two-col">
+              <div class="form-group">
+                <label class="form-label" for="calcZoneSelect">Tipe Unit</label>
+                <select id="calcZoneSelect" class="select-input">
+                  <option value="PC Reguler Semi Private">PC Reguler Semi Private</option>
+                  <option value="PC Reguler">PC Reguler</option>
+                  <option value="PC Premium" selected>PC Premium</option>
+                  <option value="PS5">PS5 Lounge</option>
+                  <option value="PS4">PS4 Pro</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="calcModeSelect">Mode Tarif</label>
+                <select id="calcModeSelect" class="select-input">
+                  <option value="regular">Reguler / Paket Hemat</option>
+                  <option value="begadang">Paket Begadang (22:00–06:00)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="calc-two-col">
+              <div class="form-group">
+                <span class="form-label">Jumlah Unit</span>
+                <div class="stepper">
+                  <button type="button" class="stepper-btn" id="calcUnitsMinus" aria-label="Kurangi jumlah unit">−</button>
+                  <span class="stepper-val mono" id="calcUnitsVal">1</span>
+                  <button type="button" class="stepper-btn" id="calcUnitsPlus" aria-label="Tambah jumlah unit">+</button>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="calcDurationRange">
+                  <span>Durasi Bermain</span>
+                  <span class="mono" id="calcDurationLabel" style="color: var(--accent-pc);">3 Jam</span>
+                </label>
+                <input type="range" id="calcDurationRange" class="range-slider" min="1" max="12" value="3">
+                <div class="duration-presets" id="calcDurationPresets">
+                  <button type="button" class="preset-btn" data-hours="1">1 Jam</button>
+                  <button type="button" class="preset-btn is-active" data-hours="3">3 Jam</button>
+                  <button type="button" class="preset-btn" data-hours="5">5 Jam</button>
+                  <button type="button" class="preset-btn" data-hours="8">8 Jam</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <span class="form-label" id="calcExtrasLabel">Tambahan (Add-on)</span>
+              <div class="addon-list">
+                <div class="addon-row">
+                  <div>
+                    <div class="addon-name" id="extraStickAddonName">Ekstra Stik DualSense / DualShock</div>
+                    <div class="addon-price mono" id="extraStickAddonPrice">Rp 5.000 / stik per sesi</div>
+                  </div>
+                  <div class="stepper addon-stepper">
+                    <button type="button" class="stepper-btn" data-addon="extraStick" data-delta="-1" aria-label="Kurangi ekstra stik">−</button>
+                    <span class="stepper-val mono" id="addonExtraStickVal">0</span>
+                    <button type="button" class="stepper-btn" data-addon="extraStick" data-delta="1" aria-label="Tambah ekstra stik">+</button>
+                  </div>
+                </div>
+
+                <div class="addon-row">
+                  <div>
+                    <div class="addon-name">Paket Kopi / Es Teh + Snack</div>
+                    <div class="addon-price mono">Rp 15.000 / paket</div>
+                  </div>
+                  <div class="stepper addon-stepper">
+                    <button type="button" class="stepper-btn" data-addon="drinkSnack" data-delta="-1" aria-label="Kurangi paket minuman">−</button>
+                    <span class="stepper-val mono" id="addonDrinkSnackVal">0</span>
+                    <button type="button" class="stepper-btn" data-addon="drinkSnack" data-delta="1" aria-label="Tambah paket minuman">+</button>
+                  </div>
+                </div>
+
+                <div class="addon-row">
+                  <div>
+                    <div class="addon-name">Mie Instan Spesial + Telur</div>
+                    <div class="addon-price mono">Rp 18.000 / porsi</div>
+                  </div>
+                  <div class="stepper addon-stepper">
+                    <button type="button" class="stepper-btn" data-addon="noodleMeal" data-delta="-1" aria-label="Kurangi mie spesial">−</button>
+                    <span class="stepper-val mono" id="addonNoodleMealVal">0</span>
+                    <button type="button" class="stepper-btn" data-addon="noodleMeal" data-delta="1" aria-label="Tambah mie spesial">+</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="receipt-box">
+              <div class="receipt-line">
+                <span id="receiptBaseLabel">Sewa 1× PC Premium (3 jam)</span>
+                <span class="mono" id="receiptBasePrice">Rp 45.000</span>
+              </div>
+              <div class="receipt-line is-discount" id="receiptDiscountRow">
+                <span id="receiptDiscountLabel">Diskon Paket Hemat (10%)</span>
+                <span class="mono" id="receiptDiscountVal">−Rp 4.500</span>
+              </div>
+              <div class="receipt-line" id="receiptAddonRow">
+                <span>Total Add-on</span>
+                <span class="mono" id="receiptAddonVal">Rp 0</span>
+              </div>
+              <div class="receipt-total">
+                <span class="receipt-total-label">Total Estimasi</span>
+                <span class="receipt-total-amount mono" id="receiptGrandTotal">Rp 40.500</span>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-primary" id="calcBookNowBtn" style="width: 100%;">
+              Booking Unit dengan Estimasi Ini
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+     
+
+
+    <section id="fasilitas">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">
+              <span>Fasilitas &amp; Lokasi</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>Fasilitas, tata tertib &amp; lokasi</span>
+            </div>
+            <h2 class="section-title">Fasilitas, Tata Tertib &amp; Lokasi</h2>
+          </div>
+        </div>
+
+        <div class="info-grid">
+          <div>
+            <div class="facility-list">
+              <div class="facility-item">
+                <div class="facility-num mono">01</div>
+                <h3 class="facility-title">Internet Fiber Stabil & Cepat</h3>
+                <p class="facility-desc">Koneksi fiber untuk main game online, download, dan nonton streaming tanpa perlu bolak-balik ke area sinyal yang lebih baik.</p>
+              </div>
+              <div class="facility-item">
+                <div class="facility-num mono">02</div>
+                <h3 class="facility-title">Bilik PS Nyaman &amp; Ruang Yang Nyaman</h3>
+                <p class="facility-desc">Bilik PS5 untuk bermain berdua atau bersama teman, dilengkapi sofa, TV besar, dan suasana ruangan yang tetap dingin.</p>
+              </div>
+              <div class="facility-item">
+                <div class="facility-num mono">03</div>
+                <h3 class="facility-title">Kafe 24 Jam &amp; Pembayaran QRIS</h3>
+                <p class="facility-desc">Pesan kopi, minuman dingin, atau makanan hangat langsung ke meja tanpa harus meninggalkan pertandingan.</p>
+              </div>
+              <div class="facility-item">
+                <div class="facility-num mono">04</div>
+                <h3 class="facility-title">Parkir Aman &amp; CCTV Diseluruh Titik</h3>
+                <p class="facility-desc">Parkir motor dan mobil bebas biaya dengan penjagaan 24 jam, Toilet bersih, dan colokan di setiap meja.</p>
+              </div>
+            </div>
+
+            <div class="rules-block">
+              <h3 class="panel-heading">Syarat & Ketentuan Prime Gaming</h3>
+              <ol class="rules-list">
+                <li><span class="rule-idx mono">1.</span><span>Toleransi keterlambatan reservasi maksimal 5 menit, Setelah itu billing Auto On Sesuai jam yang ditentukan, Jika tidak ada konfirmasi ulang maka billing akan terus berjalan, Jika ada pembatalan setelah itu unit otomatis dibuka kembali untuk pelanggan walk-in.</span></li>
+                <li><span class="rule-idx mono">2.</span><span>Dilarang merokok di zona PC Premium, PC Reguler & Reguler Semi Private, Untuk ruangan ac hanya diperbolehkan menggunakan pods/vape only, Dan untuk area PS diperbolehkan untuk smooking.</span></li>
+                <li><span class="rule-idx mono">3.</span><span>Jaga kebersihan periferal, headset, dan stik DualSense. Kerusakan akibat kelalaian menjadi tanggung jawab penuh penyewa, Dan akan dikenakan biaya pergantian sesuai item yang rusak.</span></li>
+                <li><span class="rule-idx mono">4.</span><span>Dilarang memasang software cheat, script ilegal, atau mengubah pengaturan BIOS pada unit PC.</span></li>
+                <li><span class="rule-idx mono">5.</span><span>Paket Begadang Senin- Kamis ( 21:00 – 02:00) & Jum'at-Minggu ( 22:00- 06:00 ) wajib menunjukkan kartu identitas (KTP/Kartu Pelajar) khusus pengunjung di bawah 18 tahun.</span></li>
+              </ol>
+            </div>
+          </div>
+
+          <aside class="location-panel" aria-label="Informasi Lokasi dan Kontak">
+            <h3 class="panel-heading">Lokasi &amp; Jam Operasional Prime Gaming</h3>
+            <div class="location-social-links" aria-label="Media sosial PRIME GAMING">
+              <a class="location-social-link" href="https://www.instagram.com/prime_gclub?knvt=MWxsd3pxYjh3NmlqYg==" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi Instagram PRIME GAMING">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                  <circle cx="12" cy="12" r="4"></circle>
+                  <circle cx="17.5" cy="6.5" r="0.75" fill="currentColor" stroke="none"></circle>
+                </svg>
+                <span>Instagram</span>
+              </a>
+              <a class="location-social-link" href="https://www.tiktok.com/@prime.gclub?_r=1&amp;_t=ZS-9C2766Za3iG" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi TikTok PRIME GAMING">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19.59 6.69a4.83 4.83 0 0 1-4.3-4.3V2h-3.5v13.6a2.9 2.9 0 1 1-2-2.8v-3.6a6.4 6.4 0 1 0 5.5 6.3V8.6a8.3 8.3 0 0 0 4.8 1.5V6.7h-.5z"></path>
+                </svg>
+                <span>TikTok</span>
+              </a>
+            </div>
+            <dl class="location-meta-list">
+              <div class="location-meta-item">
+                <dt>Alamat Warnet</dt>
+                <dd id="arenaAddressText">Jl. Sapi Perah No.48, RT.1/RW.2, Pd. Ranggon, Kec. Cipayung, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 13860</dd>
+              </div>
+              <div class="location-meta-item">
+                <dt>Jam Operasional</dt>
+                <dd class="mono">Senin - Kamis | 10.00 Pagi – 2.00 Malam<br>Jumat - Minggu | 24 Jam</dd>
+              </div>
+              <div class="location-meta-item">
+                <dt>Jam Paket Begadang</dt>
+                <dd class="mono">21:00 – 02:00 WIB (Senin - Kamis FLAT 5 JAM )<br>22:00 – 06:00 WIB (Jumat - Minggu FLAT 8 JAM )</dd>
+              </div>
+              <div class="location-meta-item">
+                <dt>WhatsApp Admin / Kasir</dt>
+                <dd class="mono" id="contactWhatsappDisplay">+62 815-1488-8680</dd>
+              </div>
+            </dl>
+
+            <div class="location-actions">
+              <a href="#" id="directWaBtn" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">Chat Admin WhatsApp</a>
+              <button type="button" class="btn btn-secondary btn-sm" id="copyAddressBtn">Salin Alamat</button>
+              <a href="https://maps.app.goo.gl/Ahq9y8d77R6eFDvEA" class="btn btn-secondary btn-sm" target="_blank" rel="noopener noreferrer">Buka di Google Maps</a>
+            </div>
+          </aside>
+        </div>
+
+         
+        <div class="history-panel hidden" id="localBookingHistorySection">
+          <div class="panel-header-row">
+            <div>
+              <h3 class="panel-heading">Riwayat Booking di Perangkat Ini</h3>
+              <p class="footer-sub">Tersimpan secara lokal di browser Anda untuk referensi kode booking cepat.</p>
+            </div>
+            <button type="button" class="btn btn-ghost btn-sm" id="clearLocalHistoryBtn">Hapus Riwayat</button>
+          </div>
+          <div class="history-grid" id="localBookingHistoryGrid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+   
+
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-meta">
+        <span class="brand-wordmark" id="footerBrand">PRIME GAMING</span>
+        <span class="footer-sub" id="footerMetaText">Warnet PC Gaming &amp; PS Lounge · Senin–Kamis 10.00–02.00 · Jumat–Minggu 24 Jam</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="#denah">Denah Unit</a>
+        <a href="#spek-game">Spek &amp; Game</a>
+        <a href="#tarif">Tarif</a>
+        <a href="#fasilitas">Lokasi</a>
+        <button type="button" class="operator-trigger" id="openAdminBtn" title="Buka Mode Operator Lokal (Alt+Shift+O)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+          <span>Mode Operator</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+   
+
+
+  <dialog id="bookingModal" aria-labelledby="bookingModalTitle">
+    <div class="modal-header">
+      <h2 class="modal-title" id="bookingModalTitle">Reservasi Unit PRIME GAMING</h2>
+      <button type="button" class="modal-close-btn" id="closeBookingModalBtn" aria-label="Tutup jendela reservasi">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+     
+    <form id="bookingForm" novalidate>
+      <div class="modal-body">
+        <div id="bookingFormAlert" class="alert-inline is-error hidden" role="alert"></div>
+
+        <div class="form-grid-2">
+          <div class="form-group">
+            <label class="form-label" for="bookName">Nama Pemesan *</label>
+            <input type="text" id="bookName" class="text-input" placeholder="Contoh: Dimas Pratama" required autocomplete="name">
+            <span class="field-error" id="bookNameError"></span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="bookPhone">Nomor WhatsApp *</label>
+            <input type="tel" id="bookPhone" class="text-input mono" placeholder="081514888680" required autocomplete="tel">
+            <span class="field-error" id="bookPhoneError"></span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="bookStation">Pilihan Unit *</label>
+          <select id="bookStation" class="select-input" required></select>
+          <span class="field-error" id="bookStationError"></span>
+        </div>
+
+        <div class="form-grid-2">
+          <div class="form-group">
+            <label class="form-label" for="bookDate">Tanggal Main *</label>
+            <input type="date" id="bookDate" class="text-input mono" required>
+            <span class="field-error" id="bookDateError"></span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="bookTime">Jam Mulai *</label>
+            <input type="time" id="bookTime" class="text-input mono" required>
+            <span class="field-error" id="bookTimeError"></span>
+          </div>
+        </div>
+
+        <div class="form-grid-2">
+          <div class="form-group">
+            <label class="form-label" for="bookPackage">Durasi / Paket *</label>
+            <select id="bookPackage" class="select-input">
+              <option value="regular:1">1 Jam (Reguler)</option>
+              <option value="regular:2">2 Jam (Reguler)</option>
+              <option value="regular:3" selected>3 Jam (Paket Hemat −10%)</option>
+              <option value="regular:4">4 Jam (Paket Hemat −10%)</option>
+              <option value="regular:5">5 Jam (Paket Hemat Free 45 menit)</option>
+              <option value="regular:6">6 Jam (Paket Maraton −15%)</option>
+              <option value="begadang:8">Paket Begadang (22:00 – 06:00)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" id="bookExtraStickLabel" for="bookExtraStick">Ekstra Stik PS</label>
+            <select id="bookExtraStick" class="select-input">
+              <option value="0">Tanpa Ekstra Stik</option>
+              <option value="1">+1 Stik (+Rp 5.000)</option>
+              <option value="2">+2 Stik (+Rp 10.000)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="bookNote">Catatan Tambahan (Opsional)</label>
+          <input type="text" id="bookNote" class="text-input" placeholder="Misal: Tolong siapkan EA FC 25 atau pesan Es Kopi 2 gelas">
+        </div>
+
+        <div class="receipt-box" style="padding-top: 12px;">
+          <div class="receipt-line">
+            <span id="modalPriceBreakdown">Estimasi biaya sewa</span>
+            <span class="mono" style="font-size: 1.125rem; font-weight: 700; color: var(--accent-pc);" id="modalTotalEstimate">Rp 0</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary btn-sm" id="cancelBookingBtn">Batal</button>
+        <button type="submit" class="btn btn-primary" id="submitBookingBtn">Buat Kode &amp; Kirim WhatsApp</button>
+      </div>
+    </form>
+
+     
+    <div id="bookingConfirmView" class="hidden">
+      <div class="modal-body">
+        <div class="alert-inline is-info">
+          Reservasi tercatat dengan kode <strong class="mono" id="confirmBookingCode">PG-0000</strong>. Klik tombol di bawah untuk mengirim pesan terstruktur ke WhatsApp admin agar unit segera dikunci.
+        </div>
+
+        <div class="form-group">
+          <span class="form-label">Ringkasan Pesan WhatsApp</span>
+          <div class="wa-preview-box mono" id="confirmWaPreview"></div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+          <button type="button" class="btn btn-secondary btn-sm" id="copyBookingMsgBtn">Salin Pesan</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="newBookingAgainBtn">Buat Booking Lain</button>
+        </div>
+        <a href="#" id="confirmWaLink" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Kirim ke WhatsApp Admin</a>
+      </div>
+    </div>
+  </dialog>
+
+   
+
+
+  <dialog id="adminModal" class="modal-wide" aria-labelledby="adminModalTitle">
+    <div class="modal-header">
+      <h2 class="modal-title" id="adminModalTitle">Panel Operator Lokal</h2>
+      <button type="button" class="modal-close-btn" id="closeAdminModalBtn" aria-label="Tutup panel operator">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+     
+    <form id="adminPinForm">
+      <div class="modal-body">
+        <p style="font-size: 0.875rem; color: var(--text-secondary);">
+          Masukkan PIN operator untuk mengubah status unit (Tersedia / Terpakai / Maintenance), mengatur jam selesai, atau memperbarui tarif lokal.
+        </p>
+        <div id="adminPinError" class="alert-inline is-error hidden" role="alert">PIN tidak sesuai. Silakan coba lagi.</div>
+
+        <div class="form-group" style="max-width: 280px;">
+          <label class="form-label" for="adminPinInput">PIN Operator</label>
+          <input type="password" id="adminPinInput" class="text-input mono" inputmode="numeric" maxlength="8" placeholder="••••" autocomplete="off" required>
+          <span style="font-size: 0.75rem; color: var(--text-muted);">PIN default konfigurasi: <span class="mono">1234</span></span>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary btn-sm" id="cancelAdminPinBtn">Tutup</button>
+        <button type="submit" class="btn btn-primary btn-sm">Buka Panel Operator</button>
+      </div>
+    </form>
+
+     
+    <div id="adminWorkspace" class="hidden" style="display: flex; flex-direction: column; overflow: hidden; flex: 1;">
+      <div class="modal-body">
+        <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+          <div class="segmented-group" id="adminTabBar">
+            <button type="button" class="seg-btn is-active" data-admin-tab="stations">Status &amp; Tarif Unit</button>
+            <button type="button" class="seg-btn" data-admin-tab="bookings">Log Booking Lokal</button>
+            <button type="button" class="seg-btn" data-admin-tab="settings">Pengaturan Warnet</button>
+          </div>
+          <span class="mono" style="font-size: 0.8125rem; color: var(--text-secondary);" id="adminSummaryText"></span>
+        </div>
+
+         
+        <div id="adminTabStations">
+          <p style="font-size: 0.8125rem; color: var(--text-muted); margin-bottom: 12px;">
+            Setiap perubahan langsung tersimpan ke <span class="mono">localStorage</span> dan memperbarui tampilan denah secara real-time.
+          </p>
+          <div class="admin-station-list" id="adminStationList"></div>
+        </div>
+
+         
+        <div id="adminTabBookings" class="hidden">
+          <div id="adminBookingList" class="admin-station-list"></div>
+        </div>
+
+         
+        <div id="adminTabSettings" class="hidden">
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label class="form-label" for="cfgCafeName">Nama Warnet</label>
+              <input type="text" id="cfgCafeName" class="text-input">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="cfgWhatsapp">Nomor WhatsApp Admin (format 628...)</label>
+              <input type="tel" id="cfgWhatsapp" class="text-input mono">
+            </div>
+          </div>
+          <div class="form-grid-2" style="margin-top: 14px;">
+            <div class="form-group">
+              <label class="form-label" for="cfgAddress">Alamat Warnet</label>
+              <input type="text" id="cfgAddress" class="text-input">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="cfgPin">Ubah PIN Operator</label>
+              <input type="text" id="cfgPin" class="text-input mono" maxlength="8">
+            </div>
+          </div>
+          <div style="margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center;">
+            <button type="button" class="btn btn-primary btn-sm" id="saveSettingsBtn">Simpan Pengaturan</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="resetDefaultDataBtn">Reset ke Data Default</button>
+            <span id="resetConfirmHint" class="hidden" style="font-size: 0.75rem; color: var(--status-maint);">Klik sekali lagi untuk konfirmasi reset seluruh data lokal.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-ghost btn-sm" id="lockAdminBtn">Kunci Panel</button>
+        <button type="button" class="btn btn-secondary btn-sm" id="doneAdminBtn">Selesai &amp; Tutup</button>
+      </div>
+    </div>
+  </dialog>
+
+   
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+
+   
+
+
+
+  <script>
+    (() => {
+      "use strict";
+
+       
+
+
+      const DEFAULT_CONFIG = {
+        cafeName: "PRIME GAMING",
+        whatsappNumber: "6281514888680",
+        operatorPin: "1234",
+        address: "Jl. Sapi Perah No.48, RT.1/RW.2, Pd. Ranggon, Kec. Cipayung, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 13860",
+        openHour: 10,
+        closeHour: 2,  
+        begadangRates: {
+          "PC Reguler": 40000,
+          "PC Reguler Semi Private": 40000,
+          "PC Premium": 75000,
+          "PS4": 60000,
+          "PS5": 100000
+        },
+        addons: {
+          extraStick: { label: "Ekstra Stik PS", price: 5000 },
+          drinkSnack: { label: "Paket Kopi / Es Teh + Snack", price: 15000 },
+          noodleMeal: { label: "Mie Instan Spesial + Telur", price: 18000 }
+        },
+        stations: [
+          { id: "PC-01", name: "PC Premium 01", category: "PC Premium", specs: "RTX 4070 • Double Monitor 240Hz • 32GB DDR5", ratePerHour: 12000, status: "available", endTime: null },
+          { id: "PC-03", name: "PC Premium 02", category: "PC Premium", specs: "RTX 4070 • Double Monitor 240Hz • 32GB DDR5", ratePerHour: 12000, status: "available", endTime: null },
+          { id: "PC-04", name: "PC Premium 03", category: "PC Premium", specs: "RTX 4070 • Double Monitor 240Hz • 32GB DDR5", ratePerHour: 12000, status: "available", endTime: null },
+
+          { id: "PCSP-01", name: "PC Reguler Semi Private 01", category: "PC Reguler Semi Private", specs: "RTX 3060 • 165Hz • 16GB RAM", ratePerHour: 7000, status: "available", endTime: null },
+          { id: "PCSP-02", name: "PC Reguler Semi Private 02", category: "PC Reguler Semi Private", specs: "RTX 3060 • 165Hz • 16GB RAM", ratePerHour: 7000, status: "available", endTime: null },
+          { id: "PCSP-03", name: "PC Reguler Semi Private 03", category: "PC Reguler Semi Private", specs: "RTX 3060 • 165Hz • 16GB RAM", ratePerHour: 7000, status: "available", endTime: null },
+          { id: "PCSP-04", name: "PC Reguler Semi Private 04", category: "PC Reguler Semi Private", specs: "RTX 3060 • 165Hz • 16GB RAM", ratePerHour: 7000, status: "available", endTime: null },
+
+          { id: "PCR-01", name: "PC Reguler 01", category: "PC Reguler", specs: "RTX 3060 • 165Hz • 16GB RAM", ratePerHour: 7000, status: "occupied", endTime: "22:00" },
+          { id: "PCR-02", name: "PC Reguler 02", category: "PC Reguler", specs: "RTX 3060 • 165Hz • 16GB RAM", ratePerHour: 7000, status: "available", endTime: null },
+          { id: "PCR-03", name: "PC Reguler 03", category: "PC Reguler", specs: "RTX 3060 • 165Hz • 16GB RAM", ratePerHour: 7000, status: "available", endTime: null },
+          { id: "PCR-04", name: "PC Reguler 04", category: "PC Reguler", specs: "RTX 3060 • 165Hz • 16GB RAM", ratePerHour: 7000, status: "occupied", endTime: "23:00" },
+          { id: "PCR-05", name: "PC Reguler 05", category: "PC Reguler", specs: "RTX 3060 • 165Hz • 16GB RAM", ratePerHour: 7000, status: "available", endTime: null },
+          { id: "PCR-06", name: "PC Reguler 06", category: "PC Reguler", specs: "RTX 3060 • 165Hz • 16GB RAM", ratePerHour: 7000, status: "available", endTime: null },
+          { id: "PCR-07", name: "PC Reguler 07", category: "PC Reguler", specs: "RTX 3060 • 165Hz • 16GB RAM", ratePerHour: 7000, status: "available", endTime: null },
+          { id: "PCR-08", name: "PC Reguler 08", category: "PC Reguler", specs: "RTX 3060 • 165Hz • 16GB RAM", ratePerHour: 7000, status: "available", endTime: null },
+          { id: "PCR-09", name: "PC Reguler 09", category: "PC Reguler", specs: "RTX 3060 • 165Hz • 16GB RAM", ratePerHour: 7000, status: "available", endTime: null },
+          { id: "PCR-10", name: "PC Reguler 10", category: "PC Reguler", specs: "RTX 3060 • 165Hz • 16GB RAM", ratePerHour: 7000, status: "available", endTime: null },
+
+          { id: "PS5-01", name: "PS5 Bilik 01", category: "PS5", specs: "TV 55\" 4K 120Hz • 2 DualSense", ratePerHour: 20000, status: "available", endTime: null },
+
+          { id: "PS4-01", name: "PS4 Pro 01", category: "PS4", specs: "TV 43\" FHD • 2 stik bawaan, tersedia paket 4 stik", ratePerHour: 10000, status: "maintenance", endTime: null },
+          { id: "PS4-02", name: "PS4 Pro 02", category: "PS4", specs: "TV 43\" FHD • 2 stik bawaan, tersedia paket 4 stik", ratePerHour: 10000, status: "available", endTime: null },
+          { id: "PS4-03", name: "PS4 Pro 03", category: "PS4", specs: "TV 43\" FHD • 2 stik bawaan, tersedia paket 4 stik", ratePerHour: 10000, status: "available", endTime: null },
+          { id: "PS4-04", name: "PS4 Pro 04", category: "PS4", specs: "TV 43\" FHD • 2 stik bawaan, tersedia paket 4 stik", ratePerHour: 10000, status: "available", endTime: null }
+        ],
+        hardwareSpecs: {
+          "PC Premium": {
+            zoneType: "pc",
+            title: "PC Premium — Dua Monitor 240Hz",
+            rows: [
+              ["Prosesor (CPU)", "Intel Core i7-14700K (20-Core / 28-Thread)"],
+              ["Kartu Grafis (GPU)", "NVIDIA GeForce RTX 4070 12GB GDDR6X"],
+              ["Memori & Storage", "32GB DDR5 6000MHz · 2TB NVMe Gen4 SSD"],
+              ["Monitor", "Double Monitor · 2× 27\" Fast IPS 240Hz · 0.5ms GTG · G-Sync"],
+              ["Keyboard & Mouse", "Mechanical Rapid-Trigger + Wireless 4KHz Mouse"],
+              ["Headset & Kursi", "HyperX Cloud III Surround · Kursi Ergonomis"],
+              ["Area & Koneksi", "Ruang Non-Smoking AC 18°C · LAN 2.5Gbps"]
+            ]
+          },
+          "PC Reguler": {
+            zoneType: "pc",
+            title: "Zona PC Reguler — Esports 165Hz",
+            rows: [
+              ["Prosesor (CPU)", "Intel Core i5-13400F (10-Core / 16-Thread)"],
+              ["Kartu Grafis (GPU)", "NVIDIA GeForce RTX 3060 12GB GDDR6"],
+              ["Memori & Storage", "16GB DDR4 3200MHz · 1TB NVMe SSD"],
+              ["Monitor", "24\" IPS 165Hz · 1ms Response Time"],
+              ["Keyboard & Mouse", "Mechanical Red Switch + Lightweight Gaming Mouse"],
+              ["Headset & Kursi", "Gaming Headset 7.1 · Kursi Gaming Recliner"],
+              ["Area & Koneksi", "Tersedia Area Smoking & Non-Smoking · LAN 1Gbps"]
+            ]
+          },
+          "PC Reguler Semi Private": {
+            zoneType: "pc",
+            title: "PC Reguler Semi Private — Esports 165Hz",
+            rows: [
+              ["Prosesor (CPU)", "Intel Core i5-13400F (10-Core / 16-Thread)"],
+              ["Kartu Grafis (GPU)", "NVIDIA GeForce RTX 3060 12GB GDDR6"],
+              ["Memori & Storage", "16GB DDR4 3200MHz · 1TB NVMe SSD"],
+              ["Monitor", "24\" IPS 165Hz · 1ms Response Time"],
+              ["Keyboard & Mouse", "Mechanical Red Switch + Lightweight Gaming Mouse"],
+              ["Headset & Kursi", "Gaming Headset 7.1 · Kursi Gaming Recliner"],
+              ["Area & Koneksi", "Area Semi Private · LAN 1Gbps"]
+            ]
+          },
+          "PS5": {
+            zoneType: "ps",
+            title: "PS5 — Bilik TV 4K",
+            rows: [
+              ["Konsol", "PlayStation 5 Slim Disc Edition (PS Plus Deluxe)"],
+              ["Layar TV", "Smart TV 55\" 4K UHD · HDMI 2.1 · 120Hz VRR"],
+              ["Controller Bawaan", "2× DualSense Wireless Original (Support hingga 4 Stik)"],
+              ["Audio", "Soundbar Dolby Atmos + Subwoofer Privat"],
+              ["Ruangan & Sofa", "Bilik Tertutup AC Split · Sofa Kulit Kapasitas 4 Orang"],
+              ["Charging & Kafe", "DualSense Charging Dock + Bel Panggil Kafe"],
+              ["Koneksi", "Dedicated LAN 1Gbps untuk Online Match EA FC / Co-op"]
+            ]
+          },
+          "PS4": {
+            zoneType: "ps",
+            title: "Zona PS4 Pro — Mabar Kasual & Sofa",
+            rows: [
+              ["Konsol", "PlayStation 4 Pro 1TB SSD Upgrade (Loading Cepat)"],
+              ["Layar TV", "LED TV 43\" Full HD 60Hz Low-Latency Game Mode"],
+              ["Controller", "2× DualShock 4 bawaan · Paket 4 stik tersedia"],
+              ["Tarif Stik", "2 stik Rp10.000/jam · 4 stik Rp18.000/jam"],
+              ["Audio", "Speaker Stereo Aktif + Opsi Headset Jack 3.5mm"],
+              ["Ruangan & Sofa", "Area Semi-Privat Berpartisi · Sofa Empuk 3–4 Orang"],
+              ["Koleksi Game", "Update patch terbaru EA FC, eFootball, GTA V, Naruto"],
+              ["Koneksi", "LAN Stabil untuk PlayStation Network & Update"]
+            ]
+          }
+        },
+        games: [
+          { title: "Valorant", platforms: ["PC Reguler", "PC Reguler Semi Private", "PC Premium"], genre: "FPS Taktis" },
+          { title: "Counter-Strike 2", platforms: ["PC Reguler", "PC Reguler Semi Private", "PC Premium"], genre: "FPS Taktis" },
+          { title: "Dota 2", platforms: ["PC Reguler", "PC Reguler Semi Private", "PC Premium"], genre: "MOBA" },
+          { title: "League of Legends", platforms: ["PC Reguler", "PC Reguler Semi Private", "PC Premium"], genre: "MOBA" },
+          { title: "Apex Legends", platforms: ["PC Reguler", "PC Reguler Semi Private", "PC Premium"], genre: "Battle Royale" },
+          { title: "PUBG: Battlegrounds", platforms: ["PC Reguler", "PC Reguler Semi Private", "PC Premium"], genre: "Battle Royale" },
+          { title: "Call of Duty: Warzone", platforms: ["PC Premium", "PS5"], genre: "Battle Royale" },
+          { title: "GTA V & FiveM Roleplay", platforms: ["PC Reguler", "PC Reguler Semi Private", "PC Premium", "PS4", "PS5"], genre: "Open World" },
+          { title: "EA Sports FC 25", platforms: ["PS4", "PS5", "PC Premium"], genre: "Sports" },
+          { title: "eFootball 2025", platforms: ["PS4", "PS5", "PC Reguler", "PC Reguler Semi Private"], genre: "Sports" },
+          { title: "NBA 2K25", platforms: ["PS4", "PS5"], genre: "Sports" },
+          { title: "Tekken 8", platforms: ["PS5", "PC Premium"], genre: "Fighting" },
+          { title: "Mortal Kombat 1", platforms: ["PS5", "PC Premium"], genre: "Fighting" },
+          { title: "Street Fighter 6", platforms: ["PS4", "PS5", "PC Premium"], genre: "Fighting" },
+          { title: "Naruto x Boruto Ultimate Ninja Storm", platforms: ["PS4", "PS5"], genre: "Fighting" },
+          { title: "Marvel's Spider-Man 2", platforms: ["PS5"], genre: "Action Adventure" },
+          { title: "God of War Ragnarök", platforms: ["PS4", "PS5", "PC Premium"], genre: "Action Adventure" },
+          { title: "Gran Turismo 7", platforms: ["PS4", "PS5"], genre: "Racing" },
+          { title: "It Takes Two", platforms: ["PS4", "PS5", "PC Reguler", "PC Reguler Semi Private", "PC Premium"], genre: "Co-op" },
+          { title: "Overcooked! All You Can Eat", platforms: ["PS4", "PS5"], genre: "Party Co-op" },
+          { title: "Cyberpunk 2077: Phantom Liberty", platforms: ["PC Premium", "PS5"], genre: "Action RPG" },
+          { title: "Elden Ring: Shadow of the Erdtree", platforms: ["PC Premium", "PS5", "PS4"], genre: "Action RPG" },
+          { title: "Resident Evil 4 Remake", platforms: ["PS4", "PS5", "PC Premium"], genre: "Survival Horror" },
+          { title: "Genshin Impact", platforms: ["PC Reguler", "PC Reguler Semi Private", "PC Premium", "PS5"], genre: "Action RPG" }
+        ]
+      };
+
+       
+
+
+      const STORAGE_KEYS = {
+        STATE: "prime_gaming_state_v1",
+        BOOKINGS: "prime_gaming_bookings_v1"
+      };
+
+      const DataStore = {
+        clone(obj) {
+          return JSON.parse(JSON.stringify(obj));
+        },
+        loadConfig() {
+          try {
+            const raw = window.localStorage.getItem(STORAGE_KEYS.STATE);
+            if (!raw) return this.clone(DEFAULT_CONFIG);
+            const parsed = JSON.parse(raw);
+            const savedWhatsapp = String(parsed.whatsappNumber || "").replace(/\D/g, "");
+            const whatsappNumber = ["6281234567890", "081234567890", "81234567890"].includes(savedWhatsapp)
+              ? "6281514888680"
+              : (savedWhatsapp || DEFAULT_CONFIG.whatsappNumber);
+            const oldAddress = "Jl. Esports Raya No. 88, Ruko Grand Cyber Lt. 2, Bandung";
+            const address = !parsed.address || parsed.address === oldAddress
+              ? DEFAULT_CONFIG.address
+              : parsed.address;
+            const savedStations = Array.isArray(parsed.stations) ? parsed.stations : [];
+            const premiumStations = savedStations
+              .filter((station) => station.category === "PC VIP" || station.category === "PC Premium")
+              .slice(0, 3)
+              .map((station, index) => ({
+                ...station,
+                name: `PC Premium ${String(index + 1).padStart(2, "0")}`,
+                category: "PC Premium",
+                ratePerHour: station.ratePerHour === 15000 ? 12000 : station.ratePerHour,
+                specs: "RTX 4070 • Double Monitor 240Hz • 32GB DDR5"
+              }));
+            const savedRegularStations = savedStations
+              .filter((station) => station.category === "PC Reguler")
+              .slice(0, 10)
+              .map((station, index) => ({
+                ...station,
+                id: `PCR-${String(index + 1).padStart(2, "0")}`,
+                ratePerHour: station.ratePerHour === 8000 ? 7000 : station.ratePerHour,
+                name: /^PC Reguler \d+$/.test(station.name)
+                  ? `PC Reguler ${String(index + 1).padStart(2, "0")}`
+                  : station.name
+              }));
+            const missingRegularStations = DEFAULT_CONFIG.stations
+              .filter((station) => station.category === "PC Reguler")
+              .filter((station) => !savedRegularStations.some((savedStation) => savedStation.id === station.id));
+            const regularStations = [
+              ...savedRegularStations,
+              ...missingRegularStations
+            ].slice(0, 10);
+            const savedSemiPrivateStations = savedStations
+              .filter((station) => station.category === "PC Reguler Semi Private")
+              .slice(0, 4)
+              .map((station, index) => ({
+                ...station,
+                id: `PCSP-${String(index + 1).padStart(2, "0")}`,
+                name: `PC Reguler Semi Private ${String(index + 1).padStart(2, "0")}`,
+                ratePerHour: station.ratePerHour === 8000 ? 7000 : station.ratePerHour,
+                specs: "RTX 3060 • 165Hz • 16GB RAM"
+              }));
+            const missingSemiPrivateStations = DEFAULT_CONFIG.stations
+              .filter((station) => station.category === "PC Reguler Semi Private")
+              .filter((station) => !savedSemiPrivateStations.some((savedStation) => savedStation.id === station.id));
+            const semiPrivateStations = [
+              ...savedSemiPrivateStations,
+              ...missingSemiPrivateStations
+            ].slice(0, 4);
+            const savedPS4Stations = savedStations
+              .filter((station) => station.category === "PS4")
+              .slice(0, 4)
+              .map((station, index) => ({
+                ...station,
+                id: `PS4-${String(index + 1).padStart(2, "0")}`,
+                name: `PS4 Pro ${String(index + 1).padStart(2, "0")}`,
+                ratePerHour: station.ratePerHour === 12000 ? 10000 : station.ratePerHour,
+                specs: "TV 43\" FHD • 2 stik bawaan, tersedia paket 4 stik"
+              }));
+            const missingPS4Stations = DEFAULT_CONFIG.stations
+              .filter((station) => station.category === "PS4")
+              .filter((station) => !savedPS4Stations.some((savedStation) => savedStation.id === station.id));
+            const ps4Stations = [...savedPS4Stations, ...missingPS4Stations].slice(0, 4);
+            const ps5Station = savedStations.find((station) => station.category === "PS5");
+            const ps5Stations = ps5Station
+              ? [{
+                  ...ps5Station,
+                  id: "PS5-01",
+                  name: "PS5 Bilik 01"
+                }]
+              : DEFAULT_CONFIG.stations.filter((station) => station.category === "PS5");
+            const stations = savedStations.length
+              ? [
+                  ...premiumStations,
+                  ...semiPrivateStations,
+                  ...regularStations,
+                  ...ps5Stations,
+                  ...ps4Stations,
+                  ...savedStations.filter((station) =>
+                    station.category !== "PC VIP" &&
+                    station.category !== "PC Premium" &&
+                    station.category !== "PC Reguler" &&
+                    station.category !== "PC Reguler Semi Private" &&
+                    station.category !== "PS4" &&
+                    station.category !== "PS5")
+                ]
+              : this.clone(DEFAULT_CONFIG.stations);
+            return {
+              ...this.clone(DEFAULT_CONFIG),
+              cafeName: parsed.cafeName || DEFAULT_CONFIG.cafeName,
+              whatsappNumber,
+              operatorPin: parsed.operatorPin || DEFAULT_CONFIG.operatorPin,
+              address,
+              stations
+            };
+          } catch {
+            return this.clone(DEFAULT_CONFIG);
+          }
+        },
+        saveConfig(config) {
+          try {
+            const payload = {
+              cafeName: config.cafeName,
+              whatsappNumber: config.whatsappNumber,
+              operatorPin: config.operatorPin,
+              address: config.address,
+              stations: config.stations
+            };
+            window.localStorage.setItem(STORAGE_KEYS.STATE, JSON.stringify(payload));
+          } catch {
+             
+          }
+        },
+        resetConfig() {
+          try {
+            window.localStorage.removeItem(STORAGE_KEYS.STATE);
+          } catch {
+             
+          }
+          return this.clone(DEFAULT_CONFIG);
+        },
+        loadBookings() {
+          try {
+            const raw = window.localStorage.getItem(STORAGE_KEYS.BOOKINGS);
+            const parsed = raw ? JSON.parse(raw) : [];
+            if (!Array.isArray(parsed)) return [];
+            const legacyRegularIds = {
+              "PC-02": "PCR-01",
+              "PC-06": "PCR-02",
+              "PC-07": "PCR-03",
+              "PC-08": "PCR-04",
+              "PC-09": "PCR-05",
+              "PC-10": "PCR-06",
+              "PC-11": "PCR-07",
+              "PC-12": "PCR-08",
+              "PC-13": "PCR-09",
+              "PC-14": "PCR-10"
+            };
+            return parsed.map((booking) => {
+              if (booking.category === "PS5" && (booking.stationId === "PS5-02" || booking.stationId === "PS5-03")) {
+                return { ...booking, stationId: "PS5-01" };
+              }
+              if (booking.category !== "PC Reguler" || !legacyRegularIds[booking.stationId]) return booking;
+              return {
+                ...booking,
+                stationId: legacyRegularIds[booking.stationId]
+              };
+            });
+          } catch {
+            return [];
+          }
+        },
+        saveBookings(bookings) {
+          try {
+            window.localStorage.setItem(STORAGE_KEYS.BOOKINGS, JSON.stringify(bookings.slice(0, 20)));
+          } catch {
+             
+          }
+        }
+      };
+
+       
+
+
+      const StateManager = {
+        config: DataStore.loadConfig(),
+        bookings: DataStore.loadBookings(),
+        filters: {
+          zone: "ALL",
+          status: "ALL",
+          specTab: "PC Premium",
+          gameQuery: "",
+          gamePlatform: "ALL"
+        },
+        calc: {
+          zone: "PC Premium",
+          mode: "regular",
+          units: 1,
+          hours: 3,
+          addons: {
+            extraStick: 0,
+            drinkSnack: 0,
+            noodleMeal: 0
+          }
+        },
+        adminUnlocked: false,
+        adminTab: "stations",
+        resetArmed: false,
+        lastConfirmation: null
+      };
+
+       
+
+
+      const Calculator = {
+        formatRupiah(amount) {
+          const rounded = Math.round(Number(amount) || 0);
+          return "Rp " + rounded.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+        },
+        getZoneRate(category) {
+          const match = StateManager.config.stations.find((s) => s.category === category);
+          if (match) return Number(match.ratePerHour) || 0;
+          const fallback = DEFAULT_CONFIG.stations.find((s) => s.category === category);
+          return fallback ? fallback.ratePerHour : 10000;
+        },
+        getDiscountRate(hours, mode) {
+          if (mode === "begadang") return 0;
+          if (hours >= 5) return 0.15;
+          if (hours >= 3) return 0.10;
+          return 0;
+        },
+        compute({ category, mode, units, hours, addons, customHourlyRate }) {
+          const safeUnits = Math.max(1, Math.min(6, Number(units) || 1));
+          const safeHours = mode === "begadang" ? 8 : Math.max(1, Math.min(12, Number(hours) || 1));
+          const a = addons || {};
+          const isPs4FourStickPackage = category === "PS4" && Number(a.extraStick) >= 2;
+          const hourlyRate = isPs4FourStickPackage
+            ? 18000
+            : (typeof customHourlyRate === "number" ? customHourlyRate : this.getZoneRate(category));
+
+          let baseTotal = 0;
+          let discountRate = 0;
+          let discountAmount = 0;
+
+          if (mode === "begadang") {
+            const flatPerUnit = StateManager.config.begadangRates[category] || hourlyRate * 5;
+            baseTotal = flatPerUnit * safeUnits;
+          } else {
+            baseTotal = hourlyRate * safeHours * safeUnits;
+            discountRate = this.getDiscountRate(safeHours, mode);
+            discountAmount = Math.round(baseTotal * discountRate);
+          }
+
+          const addonTotal =
+            (isPs4FourStickPackage ? 0 : (Number(a.extraStick) || 0) * DEFAULT_CONFIG.addons.extraStick.price) +
+            (Number(a.drinkSnack) || 0) * DEFAULT_CONFIG.addons.drinkSnack.price +
+            (Number(a.noodleMeal) || 0) * DEFAULT_CONFIG.addons.noodleMeal.price;
+
+          const grandTotal = baseTotal - discountAmount + addonTotal;
+
+          return {
+            units: safeUnits,
+            hours: safeHours,
+            hourlyRate,
+            baseTotal,
+            discountRate,
+            discountAmount,
+            addonTotal,
+            grandTotal
+          };
+        }
+      };
+
+       
+
+
+      const TimeUtil = {
+        pad(n) {
+          return String(n).padStart(2, "0");
+        },
+        getTodayISO() {
+          const d = new Date();
+          return `${d.getFullYear()}-${this.pad(d.getMonth() + 1)}-${this.pad(d.getDate())}`;
+        },
+        getDefaultStartTime() {
+          const d = new Date();
+          d.setMinutes(Math.ceil(d.getMinutes() / 15) * 15);
+          return `${this.pad(d.getHours())}:${this.pad(d.getMinutes())}`;
+        },
+        addHoursFromNow(hoursToAdd) {
+          const d = new Date(Date.now() + hoursToAdd * 3600000);
+          return `${this.pad(d.getHours())}:${this.pad(d.getMinutes())}`;
+        },
+        getOperationalStatus() {
+          const now = new Date();
+          const h = now.getHours();
+          const m = now.getMinutes();
+          const day = now.getDay();
+          const isWeekend = day === 0 || day === 5 || day === 6;
+          const isOpen = isWeekend ? true : (h >= 10 || h < 2);
+          const isBegadangActive = h >= 22 || h < 6;
+          return {
+            isOpen,
+            isBegadangActive,
+            timeStr: `${this.pad(h)}:${this.pad(m)} WIB`
+          };
+        }
+      };
+
+      const WhatsAppBuilder = {
+        generateCode() {
+          const existing = new Set(StateManager.bookings.map((b) => b.code));
+          let code = "";
+          do {
+            const num = Math.floor(1000 + Math.random() * 9000);
+            code = `PG-${num}`;
+          } while (existing.has(code));
+          return code;
+        },
+        formatDisplayPhone(num) {
+          const clean = String(num || "").replace(/\D/g, "");
+          if (clean.startsWith("62") && clean.length >= 11) {
+            return `+${clean}`;
+          }
+          return clean ? `+62${clean.replace(/^0/, "")}` : "+6281514888680";
+        },
+        buildMessage(record) {
+          const lines = [
+            `Halo Admin *${StateManager.config.cafeName}*, saya ingin konfirmasi reservasi unit:`,
+            "",
+            `Kode Booking : *${record.code}*`,
+            `Nama Pemesan : ${record.name}`,
+            `No. WhatsApp : ${record.phone}`,
+            `Unit Dipilih : ${record.stationName} (${record.stationId} · ${record.category})`,
+            `Jadwal Main  : ${record.date} pukul ${record.startTime} WIB`,
+            `Paket/Durasi : ${record.packageLabel}`,
+            `${record.stickPackageLabel ? "Paket Stik  : " + record.stickPackageLabel : "Ekstra Stik  : " + (record.extraStick > 0 ? record.extraStick + " stik" : "Tidak ada")}`,
+            `Estimasi     : *${Calculator.formatRupiah(record.totalEstimate)}*`
+          ];
+          if (record.note) {
+            lines.push(`Catatan      : ${record.note}`);
+          }
+          lines.push("", "Mohon konfirmasi ketersediaan unit tersebut. Terima kasih!");
+          return lines.join("\n");
+        },
+        buildUrl(message) {
+          const phone = String(StateManager.config.whatsappNumber || "6281514888680").replace(/\D/g, "");
+          return `https://api.whatsapp.com/send?phone=${phone}&text=${encodeURIComponent(message)}`;
+        }
+      };
+
+       
+
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function isPcCategory(category) {
+        return category === "PC Premium" || category === "PC Reguler" || category === "PC Reguler Semi Private";
+      }
+
+      function zoneDisplayName(category) {
+        if (category === "PS5") return "PS5 Lounge";
+        if (category === "PS4") return "PS4 Pro";
+        return category;
+      }
+
+      function showToast(message) {
+        const region = document.getElementById("toastRegion");
+        const el = document.createElement("div");
+        el.className = "toast";
+        el.textContent = message;
+        region.appendChild(el);
+        window.setTimeout(() => {
+          el.remove();
+        }, 3200);
+      }
+
+       
+
+
+      const Renderer = {
+        renderAll() {
+          this.renderBrandAndContact();
+          this.renderOperationalClock();
+          this.renderDenahBlueprint();
+          this.renderZoneSummary();
+          this.renderStationGrid();
+          this.renderSpecSheet();
+          this.renderGameLibrary();
+          this.renderRateTable();
+          this.renderCalculator();
+          this.renderBookingHistory();
+          if (StateManager.adminUnlocked) {
+            this.renderAdminPanel();
+          }
+        },
+
+        renderBrandAndContact() {
+          const { cafeName, address, whatsappNumber } = StateManager.config;
+          document.getElementById("footerBrand").textContent = cafeName;
+          document.getElementById("bookingModalTitle").textContent = `Reservasi Unit ${cafeName}`;
+          document.getElementById("arenaAddressText").textContent = address;
+          document.getElementById("contactWhatsappDisplay").textContent = WhatsAppBuilder.formatDisplayPhone(whatsappNumber);
+          document.getElementById("directWaBtn").href = WhatsAppBuilder.buildUrl(
+            `Halo Admin ${cafeName}, saya ingin bertanya mengenai ketersediaan unit hari ini.`
+          );
+          document.title = `${cafeName} — Warnet PC & PlayStation`;
+        },
+
+        renderOperationalClock() {
+          const op = TimeUtil.getOperationalStatus();
+          const stateEl = document.getElementById("openClosedLabel");
+          const clockEl = document.getElementById("liveClockText");
+          const begadangNotice = document.getElementById("happyHourNotice");
+          const begadangCardStatus = document.getElementById("begadangCardStatus");
+
+          if (op.isOpen) {
+            stateEl.textContent = "Buka Sekarang";
+            stateEl.classList.remove("is-closed");
+          } else {
+            stateEl.textContent = "Tutup Sementara (Buka 10:00)";
+            stateEl.classList.add("is-closed");
+          }
+
+          clockEl.textContent = "Senin–Kamis 10.00–02.00 · Jumat–Minggu 24 Jam";
+          begadangNotice.textContent = op.isBegadangActive
+            ? "Begadang AKTIF (22:00–06:00)"
+            : "Begadang: 22:00–06:00";
+
+          if (begadangCardStatus) {
+            begadangCardStatus.textContent = op.isBegadangActive
+              ? "Sedang aktif sekarang! Tarif flat hingga pukul 06:00 WIB."
+              : "Aktif otomatis setiap malam pukul 22:00 – 06:00 WIB.";
+          }
+
+          const availCount = StateManager.config.stations.filter((s) => s.status === "available").length;
+          const totalCount = StateManager.config.stations.length;
+          document.getElementById("heroAvailSummary").textContent = `${availCount} / ${totalCount} unit tersedia`;
+          document.getElementById("stationCountLabel").textContent = `${availCount} tersedia dari ${totalCount} unit`;
+        },
+
+        renderDenahBlueprint() {
+          const container = document.getElementById("denahBlueprintZones");
+          const groups = [
+            { key: "PC Premium", label: "PC Premium · Double Monitor 240Hz", cls: "zone-pc" },
+            { key: "PC Reguler Semi Private", label: "PC Reguler Semi Private · 165Hz", cls: "zone-pc" },
+            { key: "PC Reguler", label: "PC Reguler · 165Hz", cls: "zone-pc" },
+            { key: "PS5", label: "PS5 Bilik 4K", cls: "zone-ps" },
+            { key: "PS4", label: "PS4 Pro Lounge", cls: "zone-ps" }
+          ];
+
+          container.innerHTML = groups.map((g) => {
+            const units = StateManager.config.stations.filter((s) => s.category === g.key);
+            const avail = units.filter((u) => u.status === "available").length;
+            const seatsHtml = units.map((u) => {
+              const stateText = u.status === "available"
+                ? "Kosong"
+                : u.status === "occupied"
+                  ? (u.endTime ? `s.d ${u.endTime}` : "Terpakai")
+                  : "Maint.";
+              const disabledAttr = u.status === "maintenance" ? "disabled" : "";
+              const zoneCls = isPcCategory(u.category) ? "is-pc" : "is-ps";
+              return `
+                <button type="button" class="mini-seat ${zoneCls}" data-station-id="${escapeHtml(u.id)}" data-status="${escapeHtml(u.status)}" ${disabledAttr}>
+                  <span class="mini-seat-id mono">${escapeHtml(u.id)}</span>
+                  <span class="mini-seat-state mono">${escapeHtml(stateText)}</span>
+                </button>
+              `;
+            }).join("");
+
+            return `
+              <div class="blueprint-zone-block">
+                <div class="blueprint-zone-label">
+                  <span class="${g.cls}">${escapeHtml(g.label)}</span>
+                  <span class="mono">${avail}/${units.length}</span>
+                </div>
+                <div class="blueprint-grid">${seatsHtml}</div>
+              </div>
+            `;
+          }).join("");
+        },
+
+        renderZoneSummary() {
+          const container = document.getElementById("zoneSummaryStrip");
+          const categories = ["PC Premium", "PC Reguler Semi Private", "PC Reguler", "PS5", "PS4"];
+
+          container.innerHTML = categories.map((cat) => {
+            const units = StateManager.config.stations.filter((s) => s.category === cat);
+            const avail = units.filter((s) => s.status === "available").length;
+            const rate = Calculator.getZoneRate(cat);
+            const rateLabel = cat === "PS4"
+              ? `${Calculator.formatRupiah(rate)}–${Calculator.formatRupiah(18000)}/jam`
+              : `${Calculator.formatRupiah(rate)}/jam`;
+            const isPc = isPcCategory(cat);
+            const cls = isPc ? "is-pc" : "is-ps";
+            const specBrief = cat === "PC Premium"
+              ? "RTX 4070 · Double Monitor 240Hz"
+              : cat === "PC Reguler"
+                ? "RTX 3060 · 165Hz"
+                : cat === "PC Reguler Semi Private"
+                  ? "Area semi private · RTX 3060 · 165Hz"
+                : cat === "PS5"
+                  ? "TV 55\" 4K · 2 DualSense"
+                  : "TV 43\" FHD · 2 Stik";
+
+            return `
+              <button type="button" class="zone-kpi-card ${cls}" data-jump-zone="${escapeHtml(cat)}">
+                <div class="zone-kpi-head ${cls}">
+                  <span>${escapeHtml(zoneDisplayName(cat))}</span>
+                  <span class="mono">${escapeHtml(rateLabel)}</span>
+                </div>
+                <div class="zone-kpi-count mono">${avail} <span style="font-size: 0.875rem; font-weight: 500; color: var(--text-muted);">/ ${units.length} tersedia</span></div>
+                <div class="zone-kpi-meta">${escapeHtml(specBrief)}</div>
+              </button>
+            `;
+          }).join("");
+        },
+
+        renderStationGrid() {
+          const grid = document.getElementById("stationGrid");
+          const { zone, status } = StateManager.filters;
+
+          const filtered = StateManager.config.stations.filter((s) => {
+            const zoneMatch = zone === "ALL" || s.category === zone;
+            const statusMatch = status === "ALL" || s.status === status;
+            return zoneMatch && statusMatch;
+          });
+
+          if (!filtered.length) {
+            grid.innerHTML = `
+              <div class="empty-state">
+                <p>Tidak ada unit yang sesuai dengan kombinasi filter saat ini.</p>
+                <button type="button" class="btn btn-secondary btn-sm" id="resetStationFiltersBtn">Tampilkan Semua Unit</button>
+              </div>
+            `;
+            const resetBtn = document.getElementById("resetStationFiltersBtn");
+            if (resetBtn) {
+              resetBtn.addEventListener("click", () => {
+                StateManager.filters.zone = "ALL";
+                StateManager.filters.status = "ALL";
+                syncFilterButtons();
+                Renderer.renderStationGrid();
+              });
+            }
+            return;
+          }
+
+          grid.innerHTML = filtered.map((s) => {
+            const isPc = isPcCategory(s.category);
+            const zoneCls = isPc ? "zone-pc" : "zone-ps";
+            const isMaintenance = s.status === "maintenance";
+            const clickableCls = isMaintenance ? "" : "is-clickable";
+            const stationRate = s.category === "PS4"
+              ? `${Calculator.formatRupiah(s.ratePerHour)} <span>/ jam (2 stik) · ${Calculator.formatRupiah(18000)} / jam (4 stik)</span>`
+              : `${Calculator.formatRupiah(s.ratePerHour)} <span>/ jam</span>`;
+
+            let statusIcon = "";
+            let statusText = "";
+            let statusCls = "";
+            let ctaHint = "";
+
+            if (s.status === "available") {
+              statusCls = "is-available";
+              statusText = "Tersedia";
+              ctaHint = "Booking unit →";
+              statusIcon = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>`;
+            } else if (s.status === "occupied") {
+              statusCls = "is-occupied";
+              statusText = s.endTime ? `Terpakai · Selesai pukul ${escapeHtml(s.endTime)}` : "Terpakai";
+              ctaHint = s.endTime ? `Antre ${escapeHtml(s.endTime)} →` : "Antre sesi →";
+              statusIcon = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>`;
+            } else {
+              statusCls = "is-maintenance";
+              statusText = "Maintenance";
+              ctaHint = "Tidak tersedia";
+              statusIcon = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>`;
+            }
+
+            return `
+              <button type="button" class="station-card ${zoneCls} ${clickableCls}" data-station-id="${escapeHtml(s.id)}" data-status="${escapeHtml(s.status)}" ${isMaintenance ? 'aria-disabled="true" disabled' : ""}>
+                <div>
+                  <div class="station-meta-top">
+                    <span class="station-zone-text ${zoneCls}">${escapeHtml(zoneDisplayName(s.category))}</span>
+                    <span class="mono">${escapeHtml(s.id)}</span>
+                  </div>
+                  <div class="station-name">${escapeHtml(s.name)}</div>
+                  <div class="station-specs">${escapeHtml(s.specs)}</div>
+                  <div class="station-rate mono">${stationRate}</div>
+                </div>
+
+                <div class="station-footer">
+                  <span class="status-label ${statusCls}">${statusIcon}<span>${statusText}</span></span>
+                  <span class="station-cta-hint">${ctaHint}</span>
+                </div>
+              </button>
+            `;
+          }).join("");
+        },
+
+        renderSpecSheet() {
+          const tab = StateManager.filters.specTab;
+          const spec = StateManager.config.hardwareSpecs[tab];
+          const container = document.getElementById("specSheetContainer");
+          if (!spec) return;
+
+          const rate = Calculator.getZoneRate(tab);
+          const begadang = StateManager.config.begadangRates[tab] || rate * 5;
+          const cls = spec.zoneType === "pc" ? "is-pc" : "is-ps";
+
+          const rowsHtml = spec.rows.map(([k, v]) => `
+            <li class="spec-row">
+              <span class="spec-key">${escapeHtml(k)}</span>
+              <span class="spec-val">${escapeHtml(v)}</span>
+            </li>
+          `).join("");
+
+          container.innerHTML = `
+            <div class="spec-sheet-banner">
+              <div class="spec-sheet-title ${cls}">${escapeHtml(spec.title)}</div>
+              <div class="spec-sheet-rate mono">${escapeHtml(Calculator.formatRupiah(rate))}/jam · Begadang ${escapeHtml(Calculator.formatRupiah(begadang))}</div>
+            </div>
+            <ul class="spec-list">${rowsHtml}</ul>
+          `;
+        },
+
+        renderGameLibrary() {
+          const query = StateManager.filters.gameQuery.trim().toLowerCase();
+          const platform = StateManager.filters.gamePlatform;
+          const games = StateManager.config.games;
+
+          const matches = games.filter((g) => {
+            const matchPlatform = platform === "ALL" || g.platforms.includes(platform);
+            const matchQuery = !query ||
+              g.title.toLowerCase().includes(query) ||
+              g.genre.toLowerCase().includes(query) ||
+              g.platforms.some((p) => p.toLowerCase().includes(query));
+            return matchPlatform && matchQuery;
+          });
+
+          document.getElementById("gameTotalLabel").textContent = `${games.length} judul game`;
+          document.getElementById("gameMatchCount").textContent = `${matches.length} dari ${games.length} judul`;
+
+          const clearBtn = document.getElementById("clearGameSearchBtn");
+          clearBtn.classList.toggle("hidden", !query);
+
+          const container = document.getElementById("gameListContainer");
+          if (!matches.length) {
+            container.innerHTML = `
+              <div class="empty-state" style="border: none; border-radius: 0;">
+                <p>Game "${escapeHtml(StateManager.filters.gameQuery)}" tidak ditemukan pada filter platform ini.</p>
+                <button type="button" class="btn btn-secondary btn-sm" id="resetGameSearchBtn">Reset Pencarian</button>
+              </div>
+            `;
+            const resetBtn = document.getElementById("resetGameSearchBtn");
+            if (resetBtn) {
+              resetBtn.addEventListener("click", () => {
+                StateManager.filters.gameQuery = "";
+                StateManager.filters.gamePlatform = "ALL";
+                document.getElementById("gameSearchInput").value = "";
+                syncGamePlatformButtons();
+                Renderer.renderGameLibrary();
+              });
+            }
+            return;
+          }
+
+          container.innerHTML = matches.map((g) => `
+            <div class="game-row">
+              <div>
+                <div class="game-title">${escapeHtml(g.title)}</div>
+                <div class="game-meta">${escapeHtml(g.genre)}</div>
+              </div>
+              <div class="game-platforms mono">${escapeHtml(g.platforms.join(" · "))}</div>
+            </div>
+          `).join("");
+        },
+
+        renderRateTable() {
+          const tbody = document.getElementById("rateTableBody");
+          const categories = ["PC Premium", "PC Reguler Semi Private", "PC Reguler", "PS5", "PS4"];
+
+          tbody.innerHTML = categories.map((cat) => {
+            const hourly = Calculator.getZoneRate(cat);
+            const ps4FourStickRate = 18000;
+            const p3 = Math.round(hourly * 3 * 0.9);
+            const p5 = Math.round(hourly * 5 * 0.85);
+            const begadang = StateManager.config.begadangRates[cat] || hourly * 5;
+            const cls = isPcCategory(cat) ? "is-pc" : "is-ps";
+            const hourlyHtml = cat === "PS4"
+              ? `${escapeHtml(Calculator.formatRupiah(hourly))} (2 stik)<br>${escapeHtml(Calculator.formatRupiah(ps4FourStickRate))} (4 stik)`
+              : escapeHtml(Calculator.formatRupiah(hourly));
+            const p3Html = cat === "PS4"
+              ? `${escapeHtml(Calculator.formatRupiah(p3))} (2 stik)<br>${escapeHtml(Calculator.formatRupiah(Math.round(ps4FourStickRate * 3 * 0.9)))} (4 stik)`
+              : escapeHtml(Calculator.formatRupiah(p3));
+            const p5Html = cat === "PS4"
+              ? `${escapeHtml(Calculator.formatRupiah(p5))} (2 stik)<br>${escapeHtml(Calculator.formatRupiah(Math.round(ps4FourStickRate * 5 * 0.85)))} (4 stik)`
+              : escapeHtml(Calculator.formatRupiah(p5));
+
+            return `
+              <tr>
+                <td class="zone-name-cell ${cls}">${escapeHtml(zoneDisplayName(cat))}</td>
+                <td class="num-col mono">${hourlyHtml}</td>
+                <td class="num-col mono">${p3Html}</td>
+                <td class="num-col mono">${p5Html}</td>
+                <td class="num-col mono">${escapeHtml(Calculator.formatRupiah(begadang))}</td>
+              </tr>
+            `;
+          }).join("");
+        },
+
+        renderCalculator() {
+          const c = StateManager.calc;
+          document.getElementById("calcZoneSelect").value = c.zone;
+          document.getElementById("calcModeSelect").value = c.mode;
+          document.getElementById("calcUnitsVal").textContent = String(c.units);
+          document.getElementById("calcUnitsMinus").disabled = c.units <= 1;
+          document.getElementById("calcUnitsPlus").disabled = c.units >= 6;
+
+          const rangeEl = document.getElementById("calcDurationRange");
+          const presetBtns = document.querySelectorAll("#calcDurationPresets .preset-btn");
+
+          if (c.mode === "begadang") {
+            rangeEl.disabled = true;
+            rangeEl.value = "8";
+            document.getElementById("calcDurationLabel").textContent = "8 Jam (22:00–06:00)";
+            presetBtns.forEach((btn) => {
+              btn.disabled = true;
+              btn.classList.toggle("is-active", btn.dataset.hours === "8");
+            });
+          } else {
+            rangeEl.disabled = false;
+            rangeEl.value = String(c.hours);
+            document.getElementById("calcDurationLabel").textContent = `${c.hours} Jam`;
+            presetBtns.forEach((btn) => {
+              btn.disabled = false;
+              btn.classList.toggle("is-active", Number(btn.dataset.hours) === c.hours);
+            });
+          }
+
+          document.getElementById("addonExtraStickVal").textContent = String(c.addons.extraStick);
+          document.getElementById("addonDrinkSnackVal").textContent = String(c.addons.drinkSnack);
+          document.getElementById("addonNoodleMealVal").textContent = String(c.addons.noodleMeal);
+          const extraStickButtons = document.querySelectorAll('[data-addon="extraStick"]');
+          const isPs4 = c.zone === "PS4";
+          document.getElementById("calcExtrasLabel").textContent = isPs4 ? "Paket Stik PS4" : "Tambahan (Add-on)";
+          document.getElementById("extraStickAddonName").textContent = isPs4 ? "Jumlah stik" : "Ekstra Stik DualSense / DualShock";
+          document.getElementById("extraStickAddonPrice").textContent = isPs4
+            ? (c.addons.extraStick >= 2 ? "4 stik · Rp 18.000 / jam" : "2 stik · Rp 10.000 / jam")
+            : "Rp 5.000 / stik per sesi";
+          extraStickButtons.forEach((button) => {
+            const delta = Number(button.dataset.delta);
+            button.disabled = isPs4
+              ? (delta < 0 ? c.addons.extraStick < 2 : c.addons.extraStick >= 2)
+              : (delta < 0 ? c.addons.extraStick <= 0 : c.addons.extraStick >= 6);
+            button.setAttribute("aria-label", isPs4
+              ? (delta < 0 ? "Pilih paket 2 stik" : "Pilih paket 4 stik")
+              : (delta < 0 ? "Kurangi ekstra stik" : "Tambah ekstra stik"));
+          });
+          document.getElementById("addonExtraStickVal").textContent = isPs4
+            ? (c.addons.extraStick >= 2 ? "4 stik" : "2 stik")
+            : String(c.addons.extraStick);
+
+          const res = Calculator.compute({
+            category: c.zone,
+            mode: c.mode,
+            units: c.units,
+            hours: c.hours,
+            addons: c.addons
+          });
+
+          const baseLabel = c.mode === "begadang"
+            ? `Paket Begadang ${res.units}× ${zoneDisplayName(c.zone)} (22:00–06:00)`
+            : `Sewa ${res.units}× ${zoneDisplayName(c.zone)} (${res.hours} jam × ${Calculator.formatRupiah(res.hourlyRate)})`;
+
+          document.getElementById("receiptBaseLabel").textContent = baseLabel;
+          document.getElementById("receiptBasePrice").textContent = Calculator.formatRupiah(res.baseTotal);
+
+          const discountRow = document.getElementById("receiptDiscountRow");
+          if (res.discountAmount > 0) {
+            discountRow.classList.remove("hidden");
+            document.getElementById("receiptDiscountLabel").textContent = `Diskon Paket Hemat (${Math.round(res.discountRate * 100)}%)`;
+            document.getElementById("receiptDiscountVal").textContent = `−${Calculator.formatRupiah(res.discountAmount)}`;
+          } else {
+            discountRow.classList.add("hidden");
+          }
+
+          document.getElementById("receiptAddonVal").textContent = Calculator.formatRupiah(res.addonTotal);
+          document.getElementById("receiptGrandTotal").textContent = Calculator.formatRupiah(res.grandTotal);
+        },
+
+        renderBookingHistory() {
+          const section = document.getElementById("localBookingHistorySection");
+          const grid = document.getElementById("localBookingHistoryGrid");
+          const list = StateManager.bookings;
+
+          if (!list.length) {
+            section.classList.add("hidden");
+            return;
+          }
+
+          section.classList.remove("hidden");
+          grid.innerHTML = list.slice(0, 6).map((b) => {
+            const msg = WhatsAppBuilder.buildMessage(b);
+            const url = WhatsAppBuilder.buildUrl(msg);
+            return `
+              <div class="history-card">
+                <div class="history-card-top">
+                  <span class="booking-code-text mono">${escapeHtml(b.code)}</span>
+                  <span class="mono" style="color: var(--text-muted);">${escapeHtml(b.date)} · ${escapeHtml(b.startTime)}</span>
+                </div>
+                <div class="history-card-body">${escapeHtml(b.stationName)} · ${escapeHtml(b.packageLabel)}</div>
+                <div class="history-card-meta">${escapeHtml(b.name)} · <span class="mono">${escapeHtml(Calculator.formatRupiah(b.totalEstimate))}</span></div>
+                <div style="margin-top: 6px;">
+                  <a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Buka Ulang WhatsApp</a>
+                </div>
+              </div>
+            `;
+          }).join("");
+        },
+
+        renderAdminPanel() {
+          const stations = StateManager.config.stations;
+          const avail = stations.filter((s) => s.status === "available").length;
+          const occ = stations.filter((s) => s.status === "occupied").length;
+          const maint = stations.filter((s) => s.status === "maintenance").length;
+          document.getElementById("adminSummaryText").textContent = `${avail} Tersedia · ${occ} Terpakai · ${maint} Maint.`;
+
+           
+          document.getElementById("adminTabStations").classList.toggle("hidden", StateManager.adminTab !== "stations");
+          document.getElementById("adminTabBookings").classList.toggle("hidden", StateManager.adminTab !== "bookings");
+          document.getElementById("adminTabSettings").classList.toggle("hidden", StateManager.adminTab !== "settings");
+
+          document.querySelectorAll("#adminTabBar .seg-btn").forEach((btn) => {
+            btn.classList.toggle("is-active", btn.dataset.adminTab === StateManager.adminTab);
+          });
+
+           
+          const listEl = document.getElementById("adminStationList");
+          listEl.innerHTML = stations.map((s) => `
+            <div class="admin-station-row" data-admin-id="${escapeHtml(s.id)}">
+              <div>
+                <div style="font-weight: 600; font-size: 0.875rem;">${escapeHtml(s.name)}</div>
+                <div class="mono" style="font-size: 0.75rem; color: var(--text-muted);">${escapeHtml(s.id)} · ${escapeHtml(s.category)}</div>
+              </div>
+
+              <select class="select-input admin-status-select" aria-label="Status ${escapeHtml(s.name)}">
+                <option value="available" ${s.status === "available" ? "selected" : ""}>Tersedia</option>
+                <option value="occupied" ${s.status === "occupied" ? "selected" : ""}>Terpakai</option>
+                <option value="maintenance" ${s.status === "maintenance" ? "selected" : ""}>Maintenance</option>
+              </select>
+
+              <div class="admin-time-group">
+                <input type="time" class="text-input mono admin-endtime-input" value="${escapeHtml(s.endTime || "")}" aria-label="Jam selesai ${escapeHtml(s.name)}" ${s.status !== "occupied" ? "disabled" : ""}>
+                <button type="button" class="quick-hour-btn mono" data-quick-add="1" title="Tandai terpakai 1 jam">+1j</button>
+                <button type="button" class="quick-hour-btn mono" data-quick-add="2" title="Tandai terpakai 2 jam">+2j</button>
+                <button type="button" class="quick-hour-btn mono" data-quick-add="3" title="Tandai terpakai 3 jam">+3j</button>
+              </div>
+
+              <input type="number" class="text-input mono rate-input admin-rate-input" step="1000" min="1000" value="${escapeHtml(s.ratePerHour)}" aria-label="Tarif per jam ${escapeHtml(s.name)}">
+            </div>
+          `).join("");
+
+           
+          const bookingListEl = document.getElementById("adminBookingList");
+          if (!StateManager.bookings.length) {
+            bookingListEl.innerHTML = `<div class="empty-state"><p style="margin: 0;">Belum ada riwayat booking lokal di perangkat ini.</p></div>`;
+          } else {
+            bookingListEl.innerHTML = StateManager.bookings.map((b) => `
+              <div class="admin-station-row" style="grid-template-columns: 110px 1fr 140px auto;">
+                <span class="mono booking-code-text">${escapeHtml(b.code)}</span>
+                <div>
+                  <div style="font-size: 0.875rem; font-weight: 600;">${escapeHtml(b.name)} · ${escapeHtml(b.stationName)}</div>
+                  <div class="mono" style="font-size: 0.75rem; color: var(--text-muted);">${escapeHtml(b.date)} ${escapeHtml(b.startTime)} · ${escapeHtml(b.packageLabel)}</div>
+                </div>
+                <span class="mono" style="font-size: 0.875rem;">${escapeHtml(Calculator.formatRupiah(b.totalEstimate))}</span>
+                <button type="button" class="btn btn-secondary btn-sm admin-mark-occ-btn" data-station-id="${escapeHtml(b.stationId)}" data-hours="${escapeHtml(b.hours || 2)}">Tandai Terpakai</button>
+              </div>
+            `).join("");
+          }
+
+           
+          document.getElementById("cfgCafeName").value = StateManager.config.cafeName;
+          document.getElementById("cfgWhatsapp").value = StateManager.config.whatsappNumber;
+          document.getElementById("cfgAddress").value = StateManager.config.address;
+          document.getElementById("cfgPin").value = StateManager.config.operatorPin;
+        }
+      };
+
+       
+
+
+      const bookingModal = document.getElementById("bookingModal");
+      const bookingForm = document.getElementById("bookingForm");
+      const bookingConfirmView = document.getElementById("bookingConfirmView");
+
+      function populateBookingStations(selectedStationId) {
+        const select = document.getElementById("bookStation");
+        const groups = ["PC Premium", "PC Reguler Semi Private", "PC Reguler", "PS5", "PS4"];
+
+        select.innerHTML = groups.map((cat) => {
+          const units = StateManager.config.stations.filter((s) => s.category === cat);
+          const options = units.map((u) => {
+            const statusSuffix = u.status === "available"
+              ? "Tersedia"
+              : u.status === "occupied"
+                ? (u.endTime ? `Terpakai s.d ${u.endTime}` : "Terpakai")
+                : "Maintenance (Tidak Tersedia)";
+            const disabled = u.status === "maintenance" ? "disabled" : "";
+            return `<option value="${escapeHtml(u.id)}" ${disabled}>${escapeHtml(u.name)} (${escapeHtml(u.id)}) — ${escapeHtml(statusSuffix)}</option>`;
+          }).join("");
+          return `<optgroup label="${escapeHtml(zoneDisplayName(cat))}">${options}</optgroup>`;
+        }).join("");
+
+         
+        const target = StateManager.config.stations.find((s) => s.id === selectedStationId && s.status !== "maintenance");
+        const firstAvail = StateManager.config.stations.find((s) => s.status === "available") ||
+          StateManager.config.stations.find((s) => s.status !== "maintenance");
+
+        if (target) {
+          select.value = target.id;
+        } else if (firstAvail) {
+          select.value = firstAvail.id;
+        }
+      }
+
+      function syncBookingStickOptions() {
+        const select = document.getElementById("bookExtraStick");
+        const label = document.getElementById("bookExtraStickLabel");
+        const station = StateManager.config.stations.find((s) => s.id === document.getElementById("bookStation").value);
+        const options = [...select.options];
+
+        if (station && station.category === "PS4") {
+          label.textContent = "Paket stik PS4";
+          options[0].textContent = "2 stik — Rp 10.000/jam";
+          options[1].hidden = true;
+          options[2].textContent = "4 stik — Rp 18.000/jam";
+          if (select.value !== "2") select.value = "0";
+          return;
+        }
+
+        label.textContent = "Ekstra Stik PS";
+        options[0].textContent = "Tanpa Ekstra Stik";
+        options[1].hidden = false;
+        options[1].textContent = "+1 Stik (+Rp 5.000)";
+        options[2].textContent = "+2 Stik (+Rp 10.000)";
+      }
+
+      function updateBookingModalEstimate() {
+        const stationId = document.getElementById("bookStation").value;
+        const station = StateManager.config.stations.find((s) => s.id === stationId);
+        const pkgRaw = document.getElementById("bookPackage").value.split(":");
+        const mode = pkgRaw[0];
+        const hours = Number(pkgRaw[1]) || 1;
+        const extraStick = Number(document.getElementById("bookExtraStick").value) || 0;
+
+        if (!station) {
+          document.getElementById("modalTotalEstimate").textContent = "Rp 0";
+          return 0;
+        }
+
+        const res = Calculator.compute({
+          category: station.category,
+          mode,
+          units: 1,
+          hours,
+          addons: { extraStick },
+          customHourlyRate: Number(station.ratePerHour)
+        });
+
+        const label = mode === "begadang"
+          ? `${station.name} · Paket Begadang (8 jam)`
+          : `${station.name} · ${hours} jam${res.discountAmount > 0 ? ` (Hemat ${Math.round(res.discountRate * 100)}%)` : ""}`;
+
+        document.getElementById("modalPriceBreakdown").textContent = label;
+        document.getElementById("modalTotalEstimate").textContent = Calculator.formatRupiah(res.grandTotal);
+        return res.grandTotal;
+      }
+
+      function clearBookingErrors() {
+        document.getElementById("bookingFormAlert").classList.add("hidden");
+        ["bookNameError", "bookPhoneError", "bookStationError", "bookDateError", "bookTimeError"].forEach((id) => {
+          document.getElementById(id).textContent = "";
+        });
+      }
+
+      function openBookingModal(prefill = {}) {
+        clearBookingErrors();
+        bookingForm.classList.remove("hidden");
+        bookingConfirmView.classList.add("hidden");
+
+        let stationId = prefill.stationId || "";
+        if (!stationId && prefill.category) {
+          const match = StateManager.config.stations.find((s) => s.category === prefill.category && s.status === "available") ||
+            StateManager.config.stations.find((s) => s.category === prefill.category && s.status !== "maintenance");
+          if (match) stationId = match.id;
+        }
+
+        populateBookingStations(stationId);
+        syncBookingStickOptions();
+
+        document.getElementById("bookDate").value = TimeUtil.getTodayISO();
+        const chosenStation = StateManager.config.stations.find((s) => s.id === document.getElementById("bookStation").value);
+        if (prefill.startTime) {
+          document.getElementById("bookTime").value = prefill.startTime;
+        } else if (chosenStation && chosenStation.status === "occupied" && chosenStation.endTime) {
+          document.getElementById("bookTime").value = chosenStation.endTime;
+        } else {
+          document.getElementById("bookTime").value = TimeUtil.getDefaultStartTime();
+        }
+
+        if (prefill.packageValue) {
+          const pkgSel = document.getElementById("bookPackage");
+          if ([...pkgSel.options].some((o) => o.value === prefill.packageValue)) {
+            pkgSel.value = prefill.packageValue;
+          }
+        }
+
+        if (typeof prefill.extraStick === "number") {
+          const extraStickValue = chosenStation && chosenStation.category === "PS4"
+            ? (prefill.extraStick >= 2 ? 2 : 0)
+            : Math.min(2, prefill.extraStick);
+          document.getElementById("bookExtraStick").value = String(extraStickValue);
+        } else {
+          document.getElementById("bookExtraStick").value = "0";
+        }
+
+        document.getElementById("bookNote").value = prefill.note || "";
+        updateBookingModalEstimate();
+
+        if (!bookingModal.open) {
+          bookingModal.showModal();
+        }
+        document.getElementById("bookName").focus();
+      }
+
+      bookingForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        clearBookingErrors();
+
+        const name = document.getElementById("bookName").value.trim();
+        const phoneRaw = document.getElementById("bookPhone").value.trim();
+        const phoneDigits = phoneRaw.replace(/\D/g, "");
+        const stationId = document.getElementById("bookStation").value;
+        const date = document.getElementById("bookDate").value;
+        const startTime = document.getElementById("bookTime").value;
+        const pkgSelect = document.getElementById("bookPackage");
+        const pkgRaw = pkgSelect.value.split(":");
+        const mode = pkgRaw[0];
+        const hours = Number(pkgRaw[1]) || 1;
+        const packageLabel = pkgSelect.options[pkgSelect.selectedIndex].textContent;
+        const extraStick = Number(document.getElementById("bookExtraStick").value) || 0;
+        const note = document.getElementById("bookNote").value.trim();
+
+        const station = StateManager.config.stations.find((s) => s.id === stationId);
+        let hasError = false;
+
+        if (name.length < 2) {
+          document.getElementById("bookNameError").textContent = "Masukkan nama pemesan minimal 2 karakter.";
+          hasError = true;
+        }
+        if (phoneDigits.length < 10 || phoneDigits.length > 15) {
+          document.getElementById("bookPhoneError").textContent = "Masukkan nomor WhatsApp aktif (10–15 digit).";
+          hasError = true;
+        }
+        if (!station || station.status === "maintenance") {
+          document.getElementById("bookStationError").textContent = "Unit sedang maintenance atau tidak valid. Pilih unit lain.";
+          hasError = true;
+        }
+        if (!date) {
+          document.getElementById("bookDateError").textContent = "Pilih tanggal bermain.";
+          hasError = true;
+        }
+        if (!startTime) {
+          document.getElementById("bookTimeError").textContent = "Pilih jam mulai bermain.";
+          hasError = true;
+        }
+
+        if (hasError) {
+          const alertEl = document.getElementById("bookingFormAlert");
+          alertEl.textContent = "Periksa kembali kolom yang wajib diisi sebelum melanjutkan reservasi.";
+          alertEl.classList.remove("hidden");
+          return;
+        }
+
+        const totalEstimate = updateBookingModalEstimate();
+        const code = WhatsAppBuilder.generateCode();
+
+        const record = {
+          code,
+          name,
+          phone: phoneRaw,
+          stationId: station.id,
+          stationName: station.name,
+          category: station.category,
+          date,
+          startTime,
+          mode,
+          hours,
+          packageLabel,
+          extraStick,
+          stickPackageLabel: station.category === "PS4" ? (extraStick >= 2 ? "4 stik" : "2 stik") : "",
+          note,
+          totalEstimate,
+          createdAt: new Date().toISOString()
+        };
+
+        StateManager.bookings.unshift(record);
+        DataStore.saveBookings(StateManager.bookings);
+        Renderer.renderBookingHistory();
+        if (StateManager.adminUnlocked) Renderer.renderAdminPanel();
+
+        const message = WhatsAppBuilder.buildMessage(record);
+        const waUrl = WhatsAppBuilder.buildUrl(message);
+        StateManager.lastConfirmation = { code, message, waUrl };
+
+        document.getElementById("confirmBookingCode").textContent = code;
+        document.getElementById("confirmWaPreview").textContent = message;
+        const waLink = document.getElementById("confirmWaLink");
+        waLink.href = waUrl;
+
+        bookingForm.classList.add("hidden");
+        bookingConfirmView.classList.remove("hidden");
+        showToast(`Kode booking ${code} tersimpan. Siap kirim ke WhatsApp.`);
+      });
+
+       
+
+
+      const adminModal = document.getElementById("adminModal");
+      const adminPinForm = document.getElementById("adminPinForm");
+      const adminWorkspace = document.getElementById("adminWorkspace");
+
+      function openAdminModal() {
+        StateManager.resetArmed = false;
+        document.getElementById("resetConfirmHint").classList.add("hidden");
+        document.getElementById("adminPinError").classList.add("hidden");
+
+        if (StateManager.adminUnlocked) {
+          adminPinForm.classList.add("hidden");
+          adminWorkspace.classList.remove("hidden");
+          Renderer.renderAdminPanel();
+        } else {
+          adminPinForm.classList.remove("hidden");
+          adminWorkspace.classList.add("hidden");
+          document.getElementById("adminPinInput").value = "";
+        }
+
+        if (!adminModal.open) {
+          adminModal.showModal();
+        }
+        if (!StateManager.adminUnlocked) {
+          document.getElementById("adminPinInput").focus();
+        }
+      }
+
+      adminPinForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const entered = document.getElementById("adminPinInput").value.trim();
+        if (entered === StateManager.config.operatorPin) {
+          StateManager.adminUnlocked = true;
+          document.getElementById("adminPinError").classList.add("hidden");
+          adminPinForm.classList.add("hidden");
+          adminWorkspace.classList.remove("hidden");
+          Renderer.renderAdminPanel();
+          showToast("Mode Operator aktif.");
+        } else {
+          document.getElementById("adminPinError").classList.remove("hidden");
+          document.getElementById("adminPinInput").select();
+        }
+      });
+
+       
+
+
+      function syncFilterButtons() {
+        document.querySelectorAll("#zoneFilterBar .seg-btn").forEach((btn) => {
+          const active = btn.dataset.zone === StateManager.filters.zone;
+          btn.classList.toggle("is-active", active);
+          btn.setAttribute("aria-selected", String(active));
+        });
+        document.querySelectorAll("#statusFilterBar .seg-btn").forEach((btn) => {
+          btn.classList.toggle("is-active", btn.dataset.status === StateManager.filters.status);
+        });
+      }
+
+      function syncGamePlatformButtons() {
+        document.querySelectorAll("#gamePlatformBar .seg-btn").forEach((btn) => {
+          btn.classList.toggle("is-active", btn.dataset.platform === StateManager.filters.gamePlatform);
+        });
+      }
+
+      function bindEvents() {
+         
+        const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+        const mobileDrawer = document.getElementById("mobileNavDrawer");
+        mobileMenuBtn.addEventListener("click", () => {
+          const open = mobileDrawer.classList.toggle("is-open");
+          mobileMenuBtn.setAttribute("aria-expanded", String(open));
+        });
+        mobileDrawer.querySelectorAll("a").forEach((link) => {
+          link.addEventListener("click", () => {
+            mobileDrawer.classList.remove("is-open");
+            mobileMenuBtn.setAttribute("aria-expanded", "false");
+          });
+        });
+
+         
+        document.getElementById("headerBookBtn").addEventListener("click", () => openBookingModal());
+        document.getElementById("heroBookBtn").addEventListener("click", () => openBookingModal());
+
+         
+        document.getElementById("denahBlueprintZones").addEventListener("click", (e) => {
+          const btn = e.target.closest(".mini-seat");
+          if (!btn || btn.disabled) return;
+          openBookingModal({ stationId: btn.dataset.stationId });
+        });
+
+         
+        document.getElementById("zoneSummaryStrip").addEventListener("click", (e) => {
+          const card = e.target.closest(".zone-kpi-card");
+          if (!card) return;
+          StateManager.filters.zone = card.dataset.jumpZone;
+          StateManager.filters.status = "ALL";
+          syncFilterButtons();
+          Renderer.renderStationGrid();
+          document.getElementById("denah").scrollIntoView({ behavior: "smooth" });
+        });
+
+         
+        document.getElementById("zoneFilterBar").addEventListener("click", (e) => {
+          const btn = e.target.closest(".seg-btn");
+          if (!btn) return;
+          StateManager.filters.zone = btn.dataset.zone;
+          syncFilterButtons();
+          Renderer.renderStationGrid();
+        });
+
+        document.getElementById("statusFilterBar").addEventListener("click", (e) => {
+          const btn = e.target.closest(".seg-btn");
+          if (!btn) return;
+          StateManager.filters.status = btn.dataset.status;
+          syncFilterButtons();
+          Renderer.renderStationGrid();
+        });
+
+         
+        document.getElementById("stationGrid").addEventListener("click", (e) => {
+          const card = e.target.closest(".station-card");
+          if (!card || card.disabled) return;
+          openBookingModal({ stationId: card.dataset.stationId });
+        });
+
+         
+        document.getElementById("specTabBar").addEventListener("click", (e) => {
+          const btn = e.target.closest(".seg-btn");
+          if (!btn) return;
+          StateManager.filters.specTab = btn.dataset.spec;
+          document.querySelectorAll("#specTabBar .seg-btn").forEach((b) => {
+            const active = b === btn;
+            b.classList.toggle("is-active", active);
+            b.setAttribute("aria-selected", String(active));
+          });
+          Renderer.renderSpecSheet();
+        });
+
+         
+        const gameSearchInput = document.getElementById("gameSearchInput");
+        gameSearchInput.addEventListener("input", (e) => {
+          StateManager.filters.gameQuery = e.target.value;
+          Renderer.renderGameLibrary();
+        });
+
+        document.getElementById("clearGameSearchBtn").addEventListener("click", () => {
+          StateManager.filters.gameQuery = "";
+          gameSearchInput.value = "";
+          gameSearchInput.focus();
+          Renderer.renderGameLibrary();
+        });
+
+        document.getElementById("gamePlatformBar").addEventListener("click", (e) => {
+          const btn = e.target.closest(".seg-btn");
+          if (!btn) return;
+          StateManager.filters.gamePlatform = btn.dataset.platform;
+          syncGamePlatformButtons();
+          Renderer.renderGameLibrary();
+        });
+
+         
+        document.getElementById("promoPackages").addEventListener("click", (e) => {
+          const card = e.target.closest(".promo-card");
+          if (!card) return;
+          StateManager.calc.mode = card.dataset.presetMode;
+          StateManager.calc.hours = Number(card.dataset.presetHours) || 3;
+          Renderer.renderCalculator();
+          showToast(`Paket "${card.querySelector(".promo-card-title").textContent}" dimuat ke kalkulator.`);
+        });
+
+         
+        document.getElementById("calcZoneSelect").addEventListener("change", (e) => {
+          StateManager.calc.zone = e.target.value;
+          Renderer.renderCalculator();
+        });
+
+        document.getElementById("calcModeSelect").addEventListener("change", (e) => {
+          StateManager.calc.mode = e.target.value;
+          Renderer.renderCalculator();
+        });
+
+        document.getElementById("calcUnitsMinus").addEventListener("click", () => {
+          if (StateManager.calc.units > 1) {
+            StateManager.calc.units -= 1;
+            Renderer.renderCalculator();
+          }
+        });
+
+        document.getElementById("calcUnitsPlus").addEventListener("click", () => {
+          if (StateManager.calc.units < 6) {
+            StateManager.calc.units += 1;
+            Renderer.renderCalculator();
+          }
+        });
+
+        document.getElementById("calcDurationRange").addEventListener("input", (e) => {
+          StateManager.calc.hours = Number(e.target.value) || 1;
+          Renderer.renderCalculator();
+        });
+
+        document.getElementById("calcDurationPresets").addEventListener("click", (e) => {
+          const btn = e.target.closest(".preset-btn");
+          if (!btn || btn.disabled) return;
+          StateManager.calc.hours = Number(btn.dataset.hours) || 1;
+          Renderer.renderCalculator();
+        });
+
+        document.querySelectorAll("[data-addon]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const key = btn.dataset.addon;
+            const delta = Number(btn.dataset.delta);
+            const current = StateManager.calc.addons[key] || 0;
+            const next = key === "extraStick" && StateManager.calc.zone === "PS4"
+              ? (delta > 0 ? 2 : 0)
+              : Math.max(0, Math.min(6, current + delta));
+            StateManager.calc.addons[key] = next;
+            Renderer.renderCalculator();
+          });
+        });
+
+        document.getElementById("calcResetBtn").addEventListener("click", () => {
+          StateManager.calc = {
+            zone: "PC Premium",
+            mode: "regular",
+            units: 1,
+            hours: 3,
+            addons: { extraStick: 0, drinkSnack: 0, noodleMeal: 0 }
+          };
+          Renderer.renderCalculator();
+        });
+
+        document.getElementById("calcBookNowBtn").addEventListener("click", () => {
+          const c = StateManager.calc;
+          let pkgValue = "regular:3";
+          if (c.mode === "begadang") {
+            pkgValue = "begadang:8";
+          } else {
+            const supported = [1, 2, 3, 4, 5, 6];
+            const closest = supported.includes(c.hours) ? c.hours : (c.hours > 6 ? 6 : 1);
+            pkgValue = `regular:${closest}`;
+          }
+
+          const notes = [];
+          if (c.units > 1) notes.push(`Permintaan ${c.units} unit bersebelahan`);
+          if (c.addons.drinkSnack > 0) notes.push(`${c.addons.drinkSnack}× Paket Kopi/Snack`);
+          if (c.addons.noodleMeal > 0) notes.push(`${c.addons.noodleMeal}× Mie Spesial`);
+
+          openBookingModal({
+            category: c.zone,
+            packageValue: pkgValue,
+            extraStick: c.addons.extraStick,
+            note: notes.join(", ")
+          });
+        });
+
+         
+        document.getElementById("bookStation").addEventListener("change", () => {
+          syncBookingStickOptions();
+          updateBookingModalEstimate();
+        });
+        ["bookPackage", "bookExtraStick"].forEach((id) => {
+          document.getElementById(id).addEventListener("change", updateBookingModalEstimate);
+        });
+
+        document.getElementById("closeBookingModalBtn").addEventListener("click", () => bookingModal.close());
+        document.getElementById("cancelBookingBtn").addEventListener("click", () => bookingModal.close());
+        document.getElementById("newBookingAgainBtn").addEventListener("click", () => openBookingModal());
+
+        document.getElementById("copyBookingMsgBtn").addEventListener("click", () => {
+          if (!StateManager.lastConfirmation) return;
+          copyTextSafe(StateManager.lastConfirmation.message, "Ringkasan pesan WhatsApp berhasil disalin.");
+        });
+
+         
+        [bookingModal, adminModal].forEach((dlg) => {
+          dlg.addEventListener("click", (e) => {
+            if (e.target === dlg) dlg.close();
+          });
+        });
+
+         
+        document.getElementById("copyAddressBtn").addEventListener("click", () => {
+          copyTextSafe(StateManager.config.address, `Alamat ${StateManager.config.cafeName} berhasil disalin.`);
+        });
+
+        document.getElementById("clearLocalHistoryBtn").addEventListener("click", () => {
+          StateManager.bookings = [];
+          DataStore.saveBookings([]);
+          Renderer.renderBookingHistory();
+          if (StateManager.adminUnlocked) Renderer.renderAdminPanel();
+          showToast("Riwayat booking lokal telah dibersihkan.");
+        });
+
+         
+        document.getElementById("openAdminBtn").addEventListener("click", openAdminModal);
+        document.getElementById("closeAdminModalBtn").addEventListener("click", () => adminModal.close());
+        document.getElementById("cancelAdminPinBtn").addEventListener("click", () => adminModal.close());
+        document.getElementById("doneAdminBtn").addEventListener("click", () => adminModal.close());
+        document.getElementById("lockAdminBtn").addEventListener("click", () => {
+          StateManager.adminUnlocked = false;
+          adminModal.close();
+          showToast("Panel operator dikunci kembali.");
+        });
+
+         
+        document.addEventListener("keydown", (e) => {
+          if (e.altKey && e.shiftKey && e.key.toLowerCase() === "o") {
+            e.preventDefault();
+            openAdminModal();
+          }
+        });
+
+        document.getElementById("adminTabBar").addEventListener("click", (e) => {
+          const btn = e.target.closest(".seg-btn");
+          if (!btn) return;
+          StateManager.adminTab = btn.dataset.adminTab;
+          Renderer.renderAdminPanel();
+        });
+
+         
+        const adminStationList = document.getElementById("adminStationList");
+        adminStationList.addEventListener("change", (e) => {
+          const row = e.target.closest(".admin-station-row");
+          if (!row) return;
+          const station = StateManager.config.stations.find((s) => s.id === row.dataset.adminId);
+          if (!station) return;
+
+          if (e.target.classList.contains("admin-status-select")) {
+            station.status = e.target.value;
+            if (station.status === "occupied" && !station.endTime) {
+              station.endTime = TimeUtil.addHoursFromNow(2);
+            } else if (station.status !== "occupied") {
+              station.endTime = null;
+            }
+          } else if (e.target.classList.contains("admin-endtime-input")) {
+            station.endTime = e.target.value || null;
+          } else if (e.target.classList.contains("admin-rate-input")) {
+            const val = Number(e.target.value);
+            if (val >= 1000) station.ratePerHour = val;
+          }
+
+          DataStore.saveConfig(StateManager.config);
+          Renderer.renderAll();
+          showToast(`${station.name} diperbarui.`);
+        });
+
+        adminStationList.addEventListener("click", (e) => {
+          const btn = e.target.closest(".quick-hour-btn");
+          if (!btn) return;
+          const row = btn.closest(".admin-station-row");
+          const station = StateManager.config.stations.find((s) => s.id === row.dataset.adminId);
+          if (!station) return;
+
+          const hrs = Number(btn.dataset.quickAdd) || 1;
+          station.status = "occupied";
+          station.endTime = TimeUtil.addHoursFromNow(hrs);
+          DataStore.saveConfig(StateManager.config);
+          Renderer.renderAll();
+          showToast(`${station.name} ditandai Terpakai s.d ${station.endTime}.`);
+        });
+
+         
+        document.getElementById("adminBookingList").addEventListener("click", (e) => {
+          const btn = e.target.closest(".admin-mark-occ-btn");
+          if (!btn) return;
+          const station = StateManager.config.stations.find((s) => s.id === btn.dataset.stationId);
+          if (!station) return;
+          const hrs = Number(btn.dataset.hours) || 2;
+          station.status = "occupied";
+          station.endTime = TimeUtil.addHoursFromNow(hrs);
+          DataStore.saveConfig(StateManager.config);
+          Renderer.renderAll();
+          showToast(`${station.name} diubah ke Terpakai s.d ${station.endTime}.`);
+        });
+
+         
+        document.getElementById("saveSettingsBtn").addEventListener("click", () => {
+          const name = document.getElementById("cfgCafeName").value.trim();
+          const wa = document.getElementById("cfgWhatsapp").value.replace(/\D/g, "");
+          const addr = document.getElementById("cfgAddress").value.trim();
+          const pin = document.getElementById("cfgPin").value.trim();
+
+          if (name) StateManager.config.cafeName = name;
+          if (wa.length >= 10) StateManager.config.whatsappNumber = wa;
+          if (addr) StateManager.config.address = addr;
+          if (pin.length >= 4) StateManager.config.operatorPin = pin;
+
+          DataStore.saveConfig(StateManager.config);
+          Renderer.renderAll();
+          showToast("Pengaturan arena berhasil disimpan.");
+        });
+
+        document.getElementById("resetDefaultDataBtn").addEventListener("click", () => {
+          const hint = document.getElementById("resetConfirmHint");
+          if (!StateManager.resetArmed) {
+            StateManager.resetArmed = true;
+            hint.classList.remove("hidden");
+            return;
+          }
+          StateManager.resetArmed = false;
+          hint.classList.add("hidden");
+          StateManager.config = DataStore.resetConfig();
+          Renderer.renderAll();
+          showToast("Seluruh status unit dan pengaturan dikembalikan ke default.");
+        });
+      }
+
+      function copyTextSafe(text, successMsg) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text)
+            .then(() => showToast(successMsg))
+            .catch(() => fallbackCopy(text, successMsg));
+        } else {
+          fallbackCopy(text, successMsg);
+        }
+      }
+
+      function fallbackCopy(text, successMsg) {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand("copy");
+          showToast(successMsg);
+        } catch {
+          showToast("Gagal menyalin otomatis. Silakan salin secara manual.");
+        }
+        ta.remove();
+      }
+
+      function initPhotoCarousel() {
+        const carousel = document.getElementById("photoCarousel");
+        if (!carousel) return;
+
+        const slides = Array.from(carousel.querySelectorAll(".carousel-slide"));
+        const indicators = Array.from(carousel.querySelectorAll(".carousel-indicator"));
+        const previousButton = document.getElementById("carouselPrevious");
+        const nextButton = document.getElementById("carouselNext");
+        if (!previousButton || !nextButton || slides.length < 2 || indicators.length !== slides.length) return;
+
+        let currentIndex = 0;
+        let intervalId = null;
+        let pointerInside = false;
+        let focusInside = false;
+        let isPaused = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+        function renderSlide(index) {
+          currentIndex = (index + slides.length) % slides.length;
+          slides.forEach((slide, slideIndex) => {
+            const active = slideIndex === currentIndex;
+            const previous = slideIndex === (currentIndex - 1 + slides.length) % slides.length;
+            slide.classList.toggle("is-active", active);
+            slide.classList.toggle("is-before", previous);
+            slide.setAttribute("aria-hidden", String(!active));
+            slide.setAttribute("aria-label", `${slideIndex + 1} dari ${slides.length}`);
+            indicators[slideIndex].setAttribute("aria-pressed", String(active));
+          });
+        }
+
+        function syncAutoplay() {
+          if (intervalId !== null) {
+            window.clearInterval(intervalId);
+            intervalId = null;
+          }
+          if (!isPaused && !pointerInside && !focusInside && !document.hidden) {
+            intervalId = window.setInterval(() => renderSlide(currentIndex + 1), 5000);
+          }
+        }
+
+        function showSlide(index) {
+          renderSlide(index);
+          syncAutoplay();
+        }
+
+        previousButton.addEventListener("click", () => showSlide(currentIndex - 1));
+        nextButton.addEventListener("click", () => showSlide(currentIndex + 1));
+        indicators.forEach((indicator, index) => {
+          indicator.addEventListener("click", () => showSlide(index));
+        });
+
+        carousel.addEventListener("mouseenter", () => {
+          pointerInside = true;
+          syncAutoplay();
+        });
+        carousel.addEventListener("mouseleave", () => {
+          pointerInside = false;
+          syncAutoplay();
+        });
+        carousel.addEventListener("focusin", () => {
+          focusInside = true;
+          syncAutoplay();
+        });
+        carousel.addEventListener("focusout", (event) => {
+          if (!carousel.contains(event.relatedTarget)) {
+            focusInside = false;
+            syncAutoplay();
+          }
+        });
+        document.addEventListener("visibilitychange", syncAutoplay);
+
+        renderSlide(currentIndex);
+        syncAutoplay();
+      }
+
+      function initScrollReveal() {
+        if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+        let lastScrollY = window.scrollY;
+        let scrollDirection = "down";
+        window.addEventListener("scroll", () => {
+          const currentScrollY = window.scrollY;
+          if (currentScrollY !== lastScrollY) {
+            scrollDirection = currentScrollY > lastScrollY ? "down" : "up";
+            lastScrollY = currentScrollY;
+          }
+        }, { passive: true });
+
+        const revealTargets = document.querySelectorAll([
+          ".hero-copy",
+          ".arena-blueprint",
+          ".zone-summary-strip",
+          "main > section .section-head",
+          "#stationGrid",
+          "#specSheetContainer",
+          "#gameListContainer",
+          ".promo-packages",
+          ".calculator-card",
+          ".facility-list",
+          ".rules-block",
+          ".location-panel",
+          ".footer-inner"
+        ].join(","));
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            entry.target.dataset.scrollDirection = scrollDirection;
+            entry.target.classList.toggle("is-in-view", entry.isIntersecting);
+          });
+        }, { threshold: 0.02 });
+
+        revealTargets.forEach((target, index) => {
+          target.classList.add("scroll-reveal");
+          target.style.setProperty("--scroll-reveal-delay", `${(index % 5) * 55}ms`);
+          observer.observe(target);
+        });
+      }
+
+       
+
+
+      bindEvents();
+      Renderer.renderAll();
+      initPhotoCarousel();
+      initScrollReveal();
+      window.setInterval(() => Renderer.renderOperationalClock(), 30000);
+    })();
+  </script>
+</body>
+</html>
