@@ -13,9 +13,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    /* =========================================================================
-       1. CSS RESET & DESIGN TOKENS (:root)
-       ========================================================================= */
+     
     *, *::before, *::after {
       box-sizing: border-box;
       margin: 0;
@@ -23,7 +21,7 @@
     }
 
     :root {
-      /* Modern Cyber-Gaming Palette */
+       
       --bg-canvas: #080B18;
       --bg-surface: #11182D;
       --bg-surface-alt: #18213A;
@@ -37,7 +35,7 @@
       --border-subtle: rgba(149, 174, 255, 0.12);
       --border-strong: rgba(149, 174, 255, 0.24);
 
-      /* Zone Accents */
+       
       --accent-pc: #66A8FF;
       --accent-pc-soft: rgba(76, 142, 255, 0.12);
       --accent-pc-border: rgba(102, 168, 255, 0.42);
@@ -49,7 +47,7 @@
       --accent-ps-border: rgba(156, 128, 255, 0.44);
       --accent-ps-glow: rgba(138, 104, 255, 0.24);
 
-      /* Semantic Status Colors (always paired with text + icon) */
+       
       --status-avail: #22C55E;
       --status-avail-bg: rgba(34, 197, 94, 0.10);
       --status-occ: #F87171;
@@ -57,11 +55,11 @@
       --status-maint: #FACC15;
       --status-maint-bg: rgba(250, 204, 21, 0.10);
 
-      /* Typography */
+       
       --font-sans: "Space Grotesk", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
 
-      /* Geometry & Rhythm */
+       
       --container-max: 1200px;
       --radius-sm: 6px;
       --radius-md: 10px;
@@ -148,9 +146,9 @@
       padding-inline: 24px;
     }
 
-    /* =========================================================================
-       2. TOP NAVIGATION BAR (Strict 3-Zone Contract)
-       ========================================================================= */
+     
+
+
     .site-header {
       position: sticky;
       top: 0;
@@ -189,6 +187,8 @@
     }
 
     .brand-wordmark {
+      display: inline-flex;
+      align-items: center;
       font-size: 1.125rem;
       font-weight: 700;
       letter-spacing: -0.02em;
@@ -199,9 +199,9 @@
 
     .brand-logo {
       display: block;
-      height: 32px;
-      width: auto;
-      max-width: 190px;
+      width: clamp(120px, 15vw, 184px);
+      max-height: 40px;
+      height: auto;
       object-fit: contain;
       object-position: left center;
     }
@@ -294,9 +294,9 @@
       border-bottom: none;
     }
 
-    /* =========================================================================
-       3. BUTTON SYSTEM
-       ========================================================================= */
+     
+
+
     .btn {
       display: inline-flex;
       align-items: center;
@@ -378,9 +378,9 @@
       transform: none;
     }
 
-    /* =========================================================================
-       4. SECTION ARCHITECTURE & TYPOGRAPHY
-       ========================================================================= */
+     
+
+
     section {
       padding-block: 72px;
       border-bottom: 1px solid var(--border-subtle);
@@ -422,9 +422,9 @@
       max-width: 62ch;
     }
 
-    /* =========================================================================
-       5. SECTION 1: HERO & INTERACTIVE ARENA FLOOR SCHEMATIC
-       ========================================================================= */
+     
+
+
     .hero-section {
       position: relative;
       isolation: isolate;
@@ -472,15 +472,17 @@
 
     .hero-grid {
       display: grid;
-      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-      gap: 48px;
-      align-items: stretch;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-items: center;
+      gap: 40px;
     }
 
     .hero-copy {
       display: flex;
       flex-direction: column;
-      justify-content: center;
+      justify-content: flex-start;
+      min-width: 0;
+      max-width: none;
     }
 
     .live-status-line {
@@ -544,7 +546,146 @@
       color: var(--text-muted);
     }
 
-    /* Interactive Arena Floor Overview Panel */
+    .photo-carousel {
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      background: var(--bg-surface);
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.24);
+    }
+
+    .carousel-viewport {
+      position: relative;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      background: var(--bg-canvas);
+    }
+
+    .carousel-slide {
+      position: absolute;
+      inset: 0;
+      margin: 0;
+      transform: translateX(100%);
+      transition: transform 0.65s var(--ease-out);
+      will-change: transform;
+    }
+
+    .carousel-slide.is-active {
+      z-index: 2;
+      transform: translateX(0);
+    }
+
+    .carousel-slide.is-before {
+      z-index: 1;
+      transform: translateX(-100%);
+    }
+
+    .carousel-image {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .carousel-slide:first-child .carousel-image {
+      object-position: center 58%;
+    }
+
+    .carousel-caption {
+      position: absolute;
+      inset: auto 0 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding: clamp(18px, 3vw, 32px);
+      padding-right: 120px;
+      background: linear-gradient(transparent, rgba(4, 7, 17, 0.84));
+    }
+
+    .carousel-caption strong {
+      font-size: clamp(1rem, 2vw, 1.375rem);
+      color: #FFFFFF;
+    }
+
+    .carousel-caption span {
+      font-size: 0.875rem;
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    .carousel-controls {
+      position: absolute;
+      z-index: 3;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    .carousel-indicators,
+    .carousel-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .carousel-indicators {
+      position: absolute;
+      right: 16px;
+      bottom: 16px;
+      padding: 8px 10px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 999px;
+      background: rgba(8, 11, 24, 0.38);
+      backdrop-filter: blur(8px);
+      pointer-events: auto;
+    }
+
+    .carousel-indicator {
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      background: var(--text-muted);
+      transition: width 0.2s ease, background-color 0.2s ease;
+    }
+
+    .carousel-indicator[aria-pressed="true"] {
+      width: 24px;
+      background: var(--accent-pc);
+    }
+
+    .carousel-control {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      border-radius: 50%;
+      background: rgba(8, 11, 24, 0.32);
+      backdrop-filter: blur(8px);
+      color: var(--text-primary);
+      font-size: 1.25rem;
+      font-weight: 700;
+      opacity: 0.78;
+      pointer-events: auto;
+      transition: border-color 0.16s ease, background 0.16s ease, opacity 0.16s ease;
+    }
+
+    .carousel-control:hover {
+      border-color: rgba(255, 255, 255, 0.64);
+      background: rgba(8, 11, 24, 0.62);
+      opacity: 1;
+    }
+
+    .carousel-actions {
+      position: absolute;
+      inset: 0;
+      align-items: center;
+      justify-content: space-between;
+      padding-inline: 14px;
+      pointer-events: none;
+    }
+
+     
     .arena-blueprint {
       background: var(--bg-surface);
       border: 1px solid var(--border-subtle);
@@ -577,7 +718,10 @@
 
     .blueprint-zones {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-areas:
+        "premium semi ps5"
+        "regular regular ps4";
       align-items: start;
       gap: 12px;
     }
@@ -593,9 +737,11 @@
       background: rgba(255, 255, 255, 0.015);
     }
 
-    .blueprint-zone-block:last-child {
-      grid-column: 1 / -1;
-    }
+    .blueprint-zone-block:nth-child(1) { grid-area: premium; }
+    .blueprint-zone-block:nth-child(2) { grid-area: semi; }
+    .blueprint-zone-block:nth-child(3) { grid-area: regular; }
+    .blueprint-zone-block:nth-child(4) { grid-area: ps5; }
+    .blueprint-zone-block:nth-child(5) { grid-area: ps4; }
 
     .blueprint-zone-label {
       display: flex;
@@ -626,7 +772,7 @@
 
     .blueprint-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(104px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
       gap: 8px;
     }
 
@@ -715,7 +861,7 @@
       display: inline-block;
     }
 
-    /* Full-width zone summary below Hero Split */
+     
     .zone-summary-strip {
       margin-top: 36px;
       display: grid;
@@ -778,9 +924,9 @@
       color: var(--text-muted);
     }
 
-    /* =========================================================================
-       6. SECTION 2: LIVE STATION MAP (F1)
-       ========================================================================= */
+     
+
+
     .filter-toolbar {
       display: flex;
       flex-wrap: wrap;
@@ -966,9 +1112,9 @@
       margin-bottom: 16px;
     }
 
-    /* =========================================================================
-       7. SECTION 3: HARDWARE SPECS & GAME LIBRARY (F2)
-       ========================================================================= */
+     
+
+
     .specs-games-layout {
       display: grid;
       grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
@@ -1055,7 +1201,7 @@
       font-weight: 500;
     }
 
-    /* Game Search & List */
+     
     .game-controls {
       display: flex;
       flex-direction: column;
@@ -1166,9 +1312,9 @@
       overflow-wrap: anywhere;
     }
 
-    /* =========================================================================
-       8. SECTION 4: PRICING & BILLING CALCULATOR (F3)
-       ========================================================================= */
+     
+
+
     .pricing-layout {
       display: grid;
       grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
@@ -1275,7 +1421,7 @@
       line-height: 1.45;
     }
 
-    /* Interactive Billing Calculator */
+     
     .calculator-card {
       background: var(--bg-surface);
       border: 1px solid var(--border-subtle);
@@ -1488,9 +1634,9 @@
       letter-spacing: -0.02em;
     }
 
-    /* =========================================================================
-       9. SECTION 5: FACILITIES, RULES, LOCATION & LOCAL BOOKING HISTORY
-       ========================================================================= */
+     
+
+
     .info-grid {
       display: grid;
       grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
@@ -1671,9 +1817,9 @@
       color: var(--text-secondary);
     }
 
-    /* =========================================================================
-       10. NATIVE <dialog> MODALS (BOOKING F4 & OPERATOR F5)
-       ========================================================================= */
+     
+
+
     dialog {
       margin: auto;
       padding: 0;
@@ -1804,7 +1950,7 @@
       overflow-y: auto;
     }
 
-    /* Admin Table */
+     
     .admin-station-list {
       display: flex;
       flex-direction: column;
@@ -1861,9 +2007,9 @@
       display: none !important;
     }
 
-    /* =========================================================================
-       11. FOOTER & TOAST
-       ========================================================================= */
+     
+
+
     .site-footer {
       padding-block: 42px;
       background: linear-gradient(180deg, rgba(17, 24, 45, 0.78), #080B18);
@@ -1966,11 +2112,15 @@
       transform: translate3d(0, 0, 0);
     }
 
-    /* =========================================================================
-       12. RESPONSIVE BREAKPOINTS & REDUCED MOTION
-       ========================================================================= */
+     
+
+
     @media (max-width: 1024px) {
-      .hero-grid,
+      .hero-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 32px;
+      }
+
       .specs-games-layout,
       .pricing-layout,
       .info-grid {
@@ -1978,8 +2128,20 @@
         gap: 32px;
       }
 
+      .carousel-viewport {
+        aspect-ratio: 16 / 9;
+      }
+
       .zone-summary-strip {
         grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .blueprint-zones {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+          "premium semi"
+          "regular regular"
+          "ps5 ps4";
       }
 
       .admin-station-row {
@@ -2006,9 +2168,21 @@
         --header-height: 60px;
       }
 
-      .brand-logo {
-        height: 26px;
-        max-width: 140px;
+      .hero-section {
+        padding-top: 36px;
+        padding-bottom: 44px;
+      }
+
+      .carousel-viewport {
+        aspect-ratio: 4 / 3;
+      }
+
+      .hero-title {
+        font-size: clamp(2rem, 8vw, 2.75rem);
+      }
+
+      .arena-blueprint {
+        padding: 16px;
       }
 
       .container {
@@ -2032,12 +2206,24 @@
       }
 
       .blueprint-zones,
-      .zone-summary-strip,
       .promo-packages,
       .calc-two-col,
       .form-grid-2,
       .facility-list {
         grid-template-columns: 1fr;
+      }
+
+      .blueprint-zones {
+        grid-template-areas:
+          "premium"
+          "semi"
+          "regular"
+          "ps5"
+          "ps4";
+      }
+
+      .zone-summary-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
 
       .spec-row {
@@ -2065,6 +2251,50 @@
       }
     }
 
+    @media (max-width: 420px) {
+      .header-inner {
+        gap: 8px;
+      }
+
+      .brand-wordmark {
+        font-size: 1rem;
+      }
+
+      .brand-logo {
+        width: clamp(112px, 34vw, 140px);
+      }
+
+      .header-actions {
+        gap: 8px;
+      }
+
+      .header-actions .btn {
+        padding-inline: 10px;
+        font-size: 0.75rem;
+      }
+
+      .mobile-menu-btn {
+        width: 40px;
+        height: 40px;
+      }
+
+      .blueprint-top {
+        align-items: flex-start;
+      }
+
+      .blueprint-top .btn {
+        padding-inline: 9px;
+      }
+
+      .hero-cta-row > .btn {
+        width: 100%;
+      }
+
+      .carousel-caption span {
+        font-size: 0.75rem;
+      }
+    }
+
     @media (prefers-reduced-motion: reduce) {
       html {
         scroll-behavior: auto;
@@ -2077,9 +2307,9 @@
   </style>
 </head>
 <body>
-  <!-- =========================================================================
-       HEADER (3-Zone Top Bar Contract)
-       ========================================================================= -->
+   
+
+
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand-wordmark" id="headerBrand" aria-label="Prime Gaming">
@@ -2114,9 +2344,9 @@
   </header>
 
   <main id="top">
-    <!-- =======================================================================
-         SECTION 1: HERO & QUICK ACTION + LIVE ARENA BLUEPRINT
-         ======================================================================= -->
+     
+
+
     <section class="hero-section">
       <div class="container">
         <div class="hero-grid">
@@ -2148,40 +2378,55 @@
             </div>
           </div>
 
-          <div class="arena-blueprint" aria-label="Ringkasan Denah Unit">
-            <div class="blueprint-top">
-              <div>
-                <div class="blueprint-title">Denah Unit Hari Ini</div>
-                <div class="blueprint-sub">Pilih unit kosong untuk mulai reservasi</div>
-              </div>
-              <a href="#denah" class="btn btn-ghost btn-sm">Lihat Semua</a>
-            </div>
+          <div class="photo-carousel" id="photoCarousel" role="region" aria-roledescription="carousel" aria-label="Galeri foto PRIME GAMING">
+            <div class="carousel-viewport" aria-live="off">
+              <figure class="carousel-slide is-active" role="group" aria-roledescription="slide" aria-label="1 dari 3" aria-hidden="false">
+                <img class="carousel-image" src="assets/prime-gallery-setup.webp" alt="Setup PC gaming dual monitor dengan keyboard dan mouse RGB" fetchpriority="high">
+                <figcaption class="carousel-caption">
+                  <strong>Setup Gaming Premium</strong>
+                  <span>Nyaman untuk bermain dan berkompetisi.</span>
+                </figcaption>
+              </figure>
+              <figure class="carousel-slide" role="group" aria-roledescription="slide" aria-label="2 dari 3" aria-hidden="true">
+                <img class="carousel-image" src="assets/prime-gallery-interior.webp" alt="Area PC gaming PRIME GAMING dengan pencahayaan biru dan deretan unit" loading="lazy">
+                <figcaption class="carousel-caption">
+                  <strong>Area PC Gaming</strong>
+                  <span>Unit lengkap dengan suasana gaming yang imersif.</span>
+                </figcaption>
+              </figure>
+              <figure class="carousel-slide" role="group" aria-roledescription="slide" aria-label="3 dari 3" aria-hidden="true">
+                <img class="carousel-image" src="assets/prime-gallery-exterior.webp" alt="Tampak depan dan area parkir PRIME GAMING" loading="lazy">
+                <figcaption class="carousel-caption">
+                  <strong>Lokasi PRIME GAMING</strong>
+                  <span>Temukan tempat kami dan mampir untuk bermain.</span>
+                </figcaption>
+              </figure>
 
-            <div class="blueprint-zones" id="heroBlueprintZones">
-              <!-- Populated dynamically from StateManager -->
-            </div>
-
-            <div class="blueprint-legend">
-              <div class="legend-items">
-                <span class="legend-item"><span class="legend-swatch" style="background: var(--status-avail);"></span>Tersedia</span>
-                <span class="legend-item"><span class="legend-swatch" style="background: var(--status-occ);"></span>Terpakai</span>
-                <span class="legend-item"><span class="legend-swatch" style="background: var(--status-maint);"></span>Maintenance</span>
+              <div class="carousel-controls">
+                <div class="carousel-indicators" role="group" aria-label="Pilih foto galeri">
+                  <button type="button" class="carousel-indicator" aria-label="Tampilkan foto 1 dari 3" aria-pressed="true"></button>
+                  <button type="button" class="carousel-indicator" aria-label="Tampilkan foto 2 dari 3" aria-pressed="false"></button>
+                  <button type="button" class="carousel-indicator" aria-label="Tampilkan foto 3 dari 3" aria-pressed="false"></button>
+                </div>
+                <div class="carousel-actions">
+                  <button type="button" class="carousel-control" id="carouselPrevious" aria-label="Foto sebelumnya">‹</button>
+                  <button type="button" class="carousel-control" id="carouselNext" aria-label="Foto berikutnya">›</button>
+                </div>
               </div>
-              <span class="mono" id="happyHourNotice">Begadang: 22:00–06:00</span>
             </div>
           </div>
         </div>
 
-        <!-- Full-Width 4-Column Zone Availability Strip -->
+         
         <div class="zone-summary-strip" id="zoneSummaryStrip" aria-label="Ringkasan Ketersediaan Zona">
-          <!-- Populated dynamically -->
+           
         </div>
       </div>
     </section>
 
-    <!-- =======================================================================
-         SECTION 2: LIVE STATION MAP (F1)
-         ======================================================================= -->
+     
+
+
     <section id="denah">
       <div class="container">
         <div class="section-head">
@@ -2195,6 +2440,28 @@
             <p class="section-desc">
               Pilih zona atau status untuk melihat unit yang masih kosong. Unit yang tersedia bisa langsung dipilih untuk booking.
             </p>
+          </div>
+        </div>
+
+        <div class="arena-blueprint" aria-label="Denah dan status unit">
+          <div class="blueprint-top">
+            <div>
+              <div class="blueprint-title">Denah Unit Hari Ini</div>
+              <div class="blueprint-sub">Pilih unit kosong untuk mulai reservasi</div>
+            </div>
+            <span class="mono blueprint-sub" id="happyHourNotice">Begadang: 22:00–06:00</span>
+          </div>
+
+          <div class="blueprint-zones" id="denahBlueprintZones">
+             
+          </div>
+
+          <div class="blueprint-legend">
+            <div class="legend-items">
+              <span class="legend-item"><span class="legend-swatch" style="background: var(--status-avail);"></span>Tersedia</span>
+              <span class="legend-item"><span class="legend-swatch" style="background: var(--status-occ);"></span>Terpakai</span>
+              <span class="legend-item"><span class="legend-swatch" style="background: var(--status-maint);"></span>Maintenance</span>
+            </div>
           </div>
         </div>
 
@@ -2217,14 +2484,14 @@
         </div>
 
         <div class="station-grid" id="stationGrid" aria-live="polite">
-          <!-- Station cards rendered dynamically -->
+           
         </div>
       </div>
     </section>
 
-    <!-- =======================================================================
-         SECTION 3: SPECS & GAME LIBRARY (F2)
-         ======================================================================= -->
+     
+
+
     <section id="spek-game">
       <div class="container">
         <div class="section-head">
@@ -2242,7 +2509,7 @@
         </div>
 
         <div class="specs-games-layout">
-          <!-- Hardware Spec Comparison Tabs -->
+           
           <div>
             <div class="panel-header-row">
               <h3 class="panel-heading">Spesifikasi Perangkat Keras</h3>
@@ -2257,11 +2524,11 @@
             </div>
 
             <div class="spec-sheet" id="specSheetContainer" aria-live="polite">
-              <!-- Populated dynamically -->
+               
             </div>
           </div>
 
-          <!-- Game Library Live Search -->
+           
           <div>
             <div class="panel-header-row">
               <h3 class="panel-heading">Daftar Game</h3>
@@ -2295,16 +2562,16 @@
             </div>
 
             <div class="game-list-container" id="gameListContainer" aria-live="polite">
-              <!-- Populated dynamically -->
+               
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- =======================================================================
-         SECTION 4: PRICING & BILLING CALCULATOR (F3)
-         ======================================================================= -->
+     
+
+
     <section id="tarif">
       <div class="container">
         <div class="section-head">
@@ -2322,7 +2589,7 @@
         </div>
 
         <div class="pricing-layout">
-          <!-- Left: Tariff Reference Table + Package Presets -->
+           
           <div>
             <div class="rate-table-wrap">
               <table class="rate-table">
@@ -2336,7 +2603,7 @@
                   </tr>
                 </thead>
                 <tbody id="rateTableBody">
-                  <!-- Populated dynamically from live station rates -->
+                   
                 </tbody>
               </table>
             </div>
@@ -2362,7 +2629,7 @@
             </div>
           </div>
 
-          <!-- Right: Interactive Real-Time Billing Calculator -->
+           
           <div class="calculator-card" aria-label="Kalkulator Estimasi Biaya Sewa">
             <div class="calc-header">
               <h3 class="calc-title">Kalkulator Estimasi Biaya</h3>
@@ -2483,9 +2750,9 @@
       </div>
     </section>
 
-    <!-- =======================================================================
-         SECTION 5: RULES, FACILITIES, LOCATION & BOOKING HISTORY
-         ======================================================================= -->
+     
+
+
     <section id="fasilitas">
       <div class="container">
         <div class="section-head">
@@ -2581,7 +2848,7 @@
           </aside>
         </div>
 
-        <!-- Local Booking History (Visible once user submits at least 1 booking) -->
+         
         <div class="history-panel hidden" id="localBookingHistorySection">
           <div class="panel-header-row">
             <div>
@@ -2596,9 +2863,9 @@
     </section>
   </main>
 
-  <!-- =========================================================================
-       FOOTER & OPERATOR TRIGGER
-       ========================================================================= -->
+   
+
+
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand-meta">
@@ -2622,9 +2889,9 @@
     </div>
   </footer>
 
-  <!-- =========================================================================
-       DIALOG 1: RESERVATION & WHATSAPP CHECKOUT MODAL (F4)
-       ========================================================================= -->
+   
+
+
   <dialog id="bookingModal" aria-labelledby="bookingModalTitle">
     <div class="modal-header">
       <h2 class="modal-title" id="bookingModalTitle">Reservasi Unit PRIME GAMING</h2>
@@ -2636,7 +2903,7 @@
       </button>
     </div>
 
-    <!-- Step 1: Booking Form -->
+     
     <form id="bookingForm" novalidate>
       <div class="modal-body">
         <div id="bookingFormAlert" class="alert-inline is-error hidden" role="alert"></div>
@@ -2718,7 +2985,7 @@
       </div>
     </form>
 
-    <!-- Step 2: Confirmation View -->
+     
     <div id="bookingConfirmView" class="hidden">
       <div class="modal-body">
         <div class="alert-inline is-info">
@@ -2741,9 +3008,9 @@
     </div>
   </dialog>
 
-  <!-- =========================================================================
-       DIALOG 2: LOCAL OPERATOR PANEL (F5)
-       ========================================================================= -->
+   
+
+
   <dialog id="adminModal" class="modal-wide" aria-labelledby="adminModalTitle">
     <div class="modal-header">
       <h2 class="modal-title" id="adminModalTitle">Panel Operator Lokal</h2>
@@ -2755,7 +3022,7 @@
       </button>
     </div>
 
-    <!-- PIN Lock Screen -->
+     
     <form id="adminPinForm">
       <div class="modal-body">
         <p style="font-size: 0.875rem; color: var(--text-secondary);">
@@ -2776,7 +3043,7 @@
       </div>
     </form>
 
-    <!-- Authenticated Operator Workspace -->
+     
     <div id="adminWorkspace" class="hidden" style="display: flex; flex-direction: column; overflow: hidden; flex: 1;">
       <div class="modal-body">
         <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
@@ -2788,7 +3055,7 @@
           <span class="mono" style="font-size: 0.8125rem; color: var(--text-secondary);" id="adminSummaryText"></span>
         </div>
 
-        <!-- Tab 1: Station Manager -->
+         
         <div id="adminTabStations">
           <p style="font-size: 0.8125rem; color: var(--text-muted); margin-bottom: 12px;">
             Setiap perubahan langsung tersimpan ke <span class="mono">localStorage</span> dan memperbarui tampilan denah secara real-time.
@@ -2796,12 +3063,12 @@
           <div class="admin-station-list" id="adminStationList"></div>
         </div>
 
-        <!-- Tab 2: Local Bookings -->
+         
         <div id="adminTabBookings" class="hidden">
           <div id="adminBookingList" class="admin-station-list"></div>
         </div>
 
-        <!-- Tab 3: Config Settings -->
+         
         <div id="adminTabSettings" class="hidden">
           <div class="form-grid-2">
             <div class="form-group">
@@ -2838,27 +3105,27 @@
     </div>
   </dialog>
 
-  <!-- Toast Notification Region -->
+   
   <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
 
-  <!-- =========================================================================
-       VANILLA ES6+ MODULAR SCRIPT (Zero External Dependencies)
-       Modules: DEFAULT_CONFIG, DataStore, StateManager, Calculator, WhatsAppBuilder, Renderer
-       ========================================================================= -->
+   
+
+
+
   <script>
     (() => {
       "use strict";
 
-      /* =======================================================================
-         1. DEFAULT_CONFIG (Sesuai Skema PRD §5 + Katalog Lengkap)
-         ======================================================================= */
+       
+
+
       const DEFAULT_CONFIG = {
         cafeName: "PRIME GAMING",
         whatsappNumber: "6281514888680",
         operatorPin: "1234",
         address: "Jl. Sapi Perah No.48, RT.1/RW.2, Pd. Ranggon, Kec. Cipayung, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 13860",
         openHour: 10,
-        closeHour: 2, // Senin-Kamis: 10.00 sampai 02.00
+        closeHour: 2,  
         begadangRates: {
           "PC Reguler": 40000,
           "PC Reguler Semi Private": 40000,
@@ -2995,9 +3262,9 @@
         ]
       };
 
-      /* =======================================================================
-         2. DataStore (LocalStorage Persistence with Safe Fallback)
-         ======================================================================= */
+       
+
+
       const STORAGE_KEYS = {
         STATE: "prime_gaming_state_v1",
         BOOKINGS: "prime_gaming_bookings_v1"
@@ -3127,14 +3394,14 @@
             };
             window.localStorage.setItem(STORAGE_KEYS.STATE, JSON.stringify(payload));
           } catch {
-            // Safe no-op in restricted storage environments
+             
           }
         },
         resetConfig() {
           try {
             window.localStorage.removeItem(STORAGE_KEYS.STATE);
           } catch {
-            // no-op
+             
           }
           return this.clone(DEFAULT_CONFIG);
         },
@@ -3173,14 +3440,14 @@
           try {
             window.localStorage.setItem(STORAGE_KEYS.BOOKINGS, JSON.stringify(bookings.slice(0, 20)));
           } catch {
-            // no-op
+             
           }
         }
       };
 
-      /* =======================================================================
-         3. StateManager
-         ======================================================================= */
+       
+
+
       const StateManager = {
         config: DataStore.loadConfig(),
         bookings: DataStore.loadBookings(),
@@ -3208,9 +3475,9 @@
         lastConfirmation: null
       };
 
-      /* =======================================================================
-         4. Calculator & Formatting Engine
-         ======================================================================= */
+       
+
+
       const Calculator = {
         formatRupiah(amount) {
           const rounded = Math.round(Number(amount) || 0);
@@ -3270,9 +3537,9 @@
         }
       };
 
-      /* =======================================================================
-         5. WhatsAppBuilder & Time Utilities
-         ======================================================================= */
+       
+
+
       const TimeUtil = {
         pad(n) {
           return String(n).padStart(2, "0");
@@ -3348,9 +3615,9 @@
         }
       };
 
-      /* =======================================================================
-         6. Safe DOM Helper & Toast System
-         ======================================================================= */
+       
+
+
       function escapeHtml(str) {
         return String(str)
           .replace(/&/g, "&amp;")
@@ -3381,14 +3648,14 @@
         }, 3200);
       }
 
-      /* =======================================================================
-         7. Renderer
-         ======================================================================= */
+       
+
+
       const Renderer = {
         renderAll() {
           this.renderBrandAndContact();
           this.renderOperationalClock();
-          this.renderHeroBlueprint();
+          this.renderDenahBlueprint();
           this.renderZoneSummary();
           this.renderStationGrid();
           this.renderSpecSheet();
@@ -3445,8 +3712,8 @@
           document.getElementById("stationCountLabel").textContent = `${availCount} tersedia dari ${totalCount} unit`;
         },
 
-        renderHeroBlueprint() {
-          const container = document.getElementById("heroBlueprintZones");
+        renderDenahBlueprint() {
+          const container = document.getElementById("denahBlueprintZones");
           const groups = [
             { key: "PC Premium", label: "PC Premium · Double Monitor 240Hz", cls: "zone-pc" },
             { key: "PC Reguler Semi Private", label: "PC Reguler Semi Private · 165Hz", cls: "zone-pc" },
@@ -3831,7 +4098,7 @@
           const maint = stations.filter((s) => s.status === "maintenance").length;
           document.getElementById("adminSummaryText").textContent = `${avail} Tersedia · ${occ} Terpakai · ${maint} Maint.`;
 
-          // Tab visibility
+           
           document.getElementById("adminTabStations").classList.toggle("hidden", StateManager.adminTab !== "stations");
           document.getElementById("adminTabBookings").classList.toggle("hidden", StateManager.adminTab !== "bookings");
           document.getElementById("adminTabSettings").classList.toggle("hidden", StateManager.adminTab !== "settings");
@@ -3840,7 +4107,7 @@
             btn.classList.toggle("is-active", btn.dataset.adminTab === StateManager.adminTab);
           });
 
-          // Tab 1: Stations
+           
           const listEl = document.getElementById("adminStationList");
           listEl.innerHTML = stations.map((s) => `
             <div class="admin-station-row" data-admin-id="${escapeHtml(s.id)}">
@@ -3866,7 +4133,7 @@
             </div>
           `).join("");
 
-          // Tab 2: Bookings
+           
           const bookingListEl = document.getElementById("adminBookingList");
           if (!StateManager.bookings.length) {
             bookingListEl.innerHTML = `<div class="empty-state"><p style="margin: 0;">Belum ada riwayat booking lokal di perangkat ini.</p></div>`;
@@ -3884,7 +4151,7 @@
             `).join("");
           }
 
-          // Tab 3: Settings
+           
           document.getElementById("cfgCafeName").value = StateManager.config.cafeName;
           document.getElementById("cfgWhatsapp").value = StateManager.config.whatsappNumber;
           document.getElementById("cfgAddress").value = StateManager.config.address;
@@ -3892,9 +4159,9 @@
         }
       };
 
-      /* =======================================================================
-         8. Booking Modal Controller (F4)
-         ======================================================================= */
+       
+
+
       const bookingModal = document.getElementById("bookingModal");
       const bookingForm = document.getElementById("bookingForm");
       const bookingConfirmView = document.getElementById("bookingConfirmView");
@@ -3917,7 +4184,7 @@
           return `<optgroup label="${escapeHtml(zoneDisplayName(cat))}">${options}</optgroup>`;
         }).join("");
 
-        // Pick requested station if valid and not maintenance; otherwise first available
+         
         const target = StateManager.config.stations.find((s) => s.id === selectedStationId && s.status !== "maintenance");
         const firstAvail = StateManager.config.stations.find((s) => s.status === "available") ||
           StateManager.config.stations.find((s) => s.status !== "maintenance");
@@ -4129,9 +4396,9 @@
         showToast(`Kode booking ${code} tersimpan. Siap kirim ke WhatsApp.`);
       });
 
-      /* =======================================================================
-         9. Operator Modal Controller (F5)
-         ======================================================================= */
+       
+
+
       const adminModal = document.getElementById("adminModal");
       const adminPinForm = document.getElementById("adminPinForm");
       const adminWorkspace = document.getElementById("adminWorkspace");
@@ -4175,9 +4442,9 @@
         }
       });
 
-      /* =======================================================================
-         10. Event Wiring
-         ======================================================================= */
+       
+
+
       function syncFilterButtons() {
         document.querySelectorAll("#zoneFilterBar .seg-btn").forEach((btn) => {
           const active = btn.dataset.zone === StateManager.filters.zone;
@@ -4196,7 +4463,7 @@
       }
 
       function bindEvents() {
-        // Mobile menu toggle
+         
         const mobileMenuBtn = document.getElementById("mobileMenuBtn");
         const mobileDrawer = document.getElementById("mobileNavDrawer");
         mobileMenuBtn.addEventListener("click", () => {
@@ -4210,18 +4477,18 @@
           });
         });
 
-        // Header & Hero booking triggers
+         
         document.getElementById("headerBookBtn").addEventListener("click", () => openBookingModal());
         document.getElementById("heroBookBtn").addEventListener("click", () => openBookingModal());
 
-        // Hero blueprint mini-seat click -> open booking modal for that station
-        document.getElementById("heroBlueprintZones").addEventListener("click", (e) => {
+         
+        document.getElementById("denahBlueprintZones").addEventListener("click", (e) => {
           const btn = e.target.closest(".mini-seat");
           if (!btn || btn.disabled) return;
           openBookingModal({ stationId: btn.dataset.stationId });
         });
 
-        // Hero 4-column zone KPI click -> filter station map & scroll smoothly
+         
         document.getElementById("zoneSummaryStrip").addEventListener("click", (e) => {
           const card = e.target.closest(".zone-kpi-card");
           if (!card) return;
@@ -4232,7 +4499,7 @@
           document.getElementById("denah").scrollIntoView({ behavior: "smooth" });
         });
 
-        // F1: Zone & status filter bars
+         
         document.getElementById("zoneFilterBar").addEventListener("click", (e) => {
           const btn = e.target.closest(".seg-btn");
           if (!btn) return;
@@ -4249,14 +4516,14 @@
           Renderer.renderStationGrid();
         });
 
-        // F1: Click on any station card
+         
         document.getElementById("stationGrid").addEventListener("click", (e) => {
           const card = e.target.closest(".station-card");
           if (!card || card.disabled) return;
           openBookingModal({ stationId: card.dataset.stationId });
         });
 
-        // F2: Hardware spec tabs
+         
         document.getElementById("specTabBar").addEventListener("click", (e) => {
           const btn = e.target.closest(".seg-btn");
           if (!btn) return;
@@ -4269,7 +4536,7 @@
           Renderer.renderSpecSheet();
         });
 
-        // F2: Game search & platform filter
+         
         const gameSearchInput = document.getElementById("gameSearchInput");
         gameSearchInput.addEventListener("input", (e) => {
           StateManager.filters.gameQuery = e.target.value;
@@ -4291,7 +4558,7 @@
           Renderer.renderGameLibrary();
         });
 
-        // F3: Promo package cards -> apply to calculator
+         
         document.getElementById("promoPackages").addEventListener("click", (e) => {
           const card = e.target.closest(".promo-card");
           if (!card) return;
@@ -4301,7 +4568,7 @@
           showToast(`Paket "${card.querySelector(".promo-card-title").textContent}" dimuat ke kalkulator.`);
         });
 
-        // F3: Calculator controls
+         
         document.getElementById("calcZoneSelect").addEventListener("change", (e) => {
           StateManager.calc.zone = e.target.value;
           Renderer.renderCalculator();
@@ -4386,7 +4653,7 @@
           });
         });
 
-        // F4: Booking modal live estimate & close handlers
+         
         document.getElementById("bookStation").addEventListener("change", () => {
           syncBookingStickOptions();
           updateBookingModalEstimate();
@@ -4404,14 +4671,14 @@
           copyTextSafe(StateManager.lastConfirmation.message, "Ringkasan pesan WhatsApp berhasil disalin.");
         });
 
-        // Backdrop click to close dialogs
+         
         [bookingModal, adminModal].forEach((dlg) => {
           dlg.addEventListener("click", (e) => {
             if (e.target === dlg) dlg.close();
           });
         });
 
-        // Section 5: Copy address & Clear local history
+         
         document.getElementById("copyAddressBtn").addEventListener("click", () => {
           copyTextSafe(StateManager.config.address, `Alamat ${StateManager.config.cafeName} berhasil disalin.`);
         });
@@ -4424,7 +4691,7 @@
           showToast("Riwayat booking lokal telah dibersihkan.");
         });
 
-        // F5: Operator panel triggers & controls
+         
         document.getElementById("openAdminBtn").addEventListener("click", openAdminModal);
         document.getElementById("closeAdminModalBtn").addEventListener("click", () => adminModal.close());
         document.getElementById("cancelAdminPinBtn").addEventListener("click", () => adminModal.close());
@@ -4435,7 +4702,7 @@
           showToast("Panel operator dikunci kembali.");
         });
 
-        // Secret keyboard shortcut Alt+Shift+O for Operator Mode
+         
         document.addEventListener("keydown", (e) => {
           if (e.altKey && e.shiftKey && e.key.toLowerCase() === "o") {
             e.preventDefault();
@@ -4450,7 +4717,7 @@
           Renderer.renderAdminPanel();
         });
 
-        // Operator station updates (delegated)
+         
         const adminStationList = document.getElementById("adminStationList");
         adminStationList.addEventListener("change", (e) => {
           const row = e.target.closest(".admin-station-row");
@@ -4492,7 +4759,7 @@
           showToast(`${station.name} ditandai Terpakai s.d ${station.endTime}.`);
         });
 
-        // Operator mark unit occupied from booking log
+         
         document.getElementById("adminBookingList").addEventListener("click", (e) => {
           const btn = e.target.closest(".admin-mark-occ-btn");
           if (!btn) return;
@@ -4506,7 +4773,7 @@
           showToast(`${station.name} diubah ke Terpakai s.d ${station.endTime}.`);
         });
 
-        // Operator settings save & two-step reset
+         
         document.getElementById("saveSettingsBtn").addEventListener("click", () => {
           const name = document.getElementById("cfgCafeName").value.trim();
           const wa = document.getElementById("cfgWhatsapp").value.replace(/\D/g, "");
@@ -4564,6 +4831,80 @@
         ta.remove();
       }
 
+      function initPhotoCarousel() {
+        const carousel = document.getElementById("photoCarousel");
+        if (!carousel) return;
+
+        const slides = Array.from(carousel.querySelectorAll(".carousel-slide"));
+        const indicators = Array.from(carousel.querySelectorAll(".carousel-indicator"));
+        const previousButton = document.getElementById("carouselPrevious");
+        const nextButton = document.getElementById("carouselNext");
+        if (!previousButton || !nextButton || slides.length < 2 || indicators.length !== slides.length) return;
+
+        let currentIndex = 0;
+        let intervalId = null;
+        let pointerInside = false;
+        let focusInside = false;
+        let isPaused = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+        function renderSlide(index) {
+          currentIndex = (index + slides.length) % slides.length;
+          slides.forEach((slide, slideIndex) => {
+            const active = slideIndex === currentIndex;
+            const previous = slideIndex === (currentIndex - 1 + slides.length) % slides.length;
+            slide.classList.toggle("is-active", active);
+            slide.classList.toggle("is-before", previous);
+            slide.setAttribute("aria-hidden", String(!active));
+            slide.setAttribute("aria-label", `${slideIndex + 1} dari ${slides.length}`);
+            indicators[slideIndex].setAttribute("aria-pressed", String(active));
+          });
+        }
+
+        function syncAutoplay() {
+          if (intervalId !== null) {
+            window.clearInterval(intervalId);
+            intervalId = null;
+          }
+          if (!isPaused && !pointerInside && !focusInside && !document.hidden) {
+            intervalId = window.setInterval(() => renderSlide(currentIndex + 1), 5000);
+          }
+        }
+
+        function showSlide(index) {
+          renderSlide(index);
+          syncAutoplay();
+        }
+
+        previousButton.addEventListener("click", () => showSlide(currentIndex - 1));
+        nextButton.addEventListener("click", () => showSlide(currentIndex + 1));
+        indicators.forEach((indicator, index) => {
+          indicator.addEventListener("click", () => showSlide(index));
+        });
+
+        carousel.addEventListener("mouseenter", () => {
+          pointerInside = true;
+          syncAutoplay();
+        });
+        carousel.addEventListener("mouseleave", () => {
+          pointerInside = false;
+          syncAutoplay();
+        });
+        carousel.addEventListener("focusin", () => {
+          focusInside = true;
+          syncAutoplay();
+        });
+        carousel.addEventListener("focusout", (event) => {
+          if (!carousel.contains(event.relatedTarget)) {
+            focusInside = false;
+            syncAutoplay();
+          }
+        });
+        document.addEventListener("visibilitychange", syncAutoplay);
+
+        renderSlide(currentIndex);
+        syncAutoplay();
+      }
+
       function initScrollReveal() {
         if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
@@ -4606,11 +4947,12 @@
         });
       }
 
-      /* =======================================================================
-         11. Bootstrap
-         ======================================================================= */
+       
+
+
       bindEvents();
       Renderer.renderAll();
+      initPhotoCarousel();
       initScrollReveal();
       window.setInterval(() => Renderer.renderOperationalClock(), 30000);
     })();
