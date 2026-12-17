@@ -3290,7 +3290,7 @@
               : parsed.address;
             const savedStations = Array.isArray(parsed.stations) ? parsed.stations : [];
             const premiumStations = savedStations
-              .filter((station) => station.cam Operasional Prime Gamingtegory === "PC VIP" || station.category === "PC Premium")
+              .filter((station) => station.category === "PC VIP" || station.category === "PC Premium")
               .slice(0, 3)
               .map((station, index) => ({
                 ...station,
